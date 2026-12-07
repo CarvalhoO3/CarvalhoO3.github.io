@@ -1,0 +1,101 @@
+{
+  "projetos": [
+    {
+      "slug": "analise-vendas-ecommerce",
+      "titulo": "Análise de vendas de e-commerce com SQL, Python e painel",
+      "frase": "Dados públicos de cerca de 100 mil pedidos de um marketplace brasileiro, de jan/2017 a ago/2018: faturamento, ticket médio, atraso na entrega e recompra.",
+      "destaques": [
+        { "numero": "97.905", "texto": "pedidos analisados" },
+        { "numero": "4,28", "texto": "nota média dos pedidos entregues no prazo; com 8 dias ou mais de atraso, cai para 1,69" },
+        { "numero": "3,0%", "texto": "dos clientes compraram de novo" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "github": "https://github.com/CarvalhoO3/analise-vendas-ecommerce",
+      "painel": "https://carvalhoo3.github.io/analise-vendas-ecommerce/painel.html",
+      "categoria": "Para empresas",
+      "em_breve": false
+    },
+    {
+      "slug": "preco-combustiveis-campinas",
+      "titulo": "Onde abastecer mais barato em Campinas e região",
+      "frase": "Preços de gasolina comum e etanol coletados pela ANP em 422 postos de 10 cidades da região, de dez/2024 a nov/2026.",
+      "destaques": [
+        { "numero": "23.313", "texto": "preços analisados" },
+        { "numero": "R$ 1,12", "texto": "por litro entre a média do posto mais caro e a do mais barato de Campinas, cerca de R$ 56 num tanque de 50 litros" },
+        { "numero": "22", "texto": "dos 24 meses com o etanol custando até 70% do preço da gasolina" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "github": "https://github.com/CarvalhoO3/preco-combustiveis-campinas",
+      "painel": "https://carvalhoo3.github.io/preco-combustiveis-campinas/painel.html",
+      "categoria": "Análise",
+      "em_breve": false
+    },
+    {
+      "slug": "painel-rh-rotatividade",
+      "titulo": "Painel de RH: quem sai, onde e quem tem mais risco",
+      "frase": "Rotatividade de funcionários com a base pública IBM HR Analytics, uma base fictícia criada pela IBM para estudo, com 1.470 funcionários.",
+      "destaques": [
+        { "numero": "16,1%", "texto": "de taxa de saída geral (237 de 1.470 funcionários)" },
+        { "numero": "30,5%", "texto": "de saída entre quem faz hora extra, contra 10,4% de quem não faz" },
+        { "numero": "81,3%", "texto": "saíram entre os 32 funcionários com os três fatores de risco" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "numpy", "matplotlib"],
+      "github": "https://github.com/CarvalhoO3/painel-rh-rotatividade",
+      "painel": "https://carvalhoo3.github.io/painel-rh-rotatividade/painel.html",
+      "categoria": "Para empresas",
+      "em_breve": false
+    },
+    {
+      "slug": "rendimento-real-poupanca-cdi",
+      "titulo": "Poupança x CDI descontando a inflação, de jan/2016 a out/2026",
+      "frase": "Rendimento real da poupança e do CDI calculado com séries oficiais do Banco Central (poupança, CDI e IPCA). Análise de dados históricos, não é recomendação de investimento.",
+      "destaques": [
+        { "numero": "71,5%", "texto": "de inflação (IPCA) somada no período" },
+        { "numero": "11,5%", "texto": "de ganho real da poupança no período; o CDI bruto teve 59,0%" },
+        { "numero": "44", "texto": "dos 130 meses com a poupança rendendo menos que a inflação" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "github": "https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi",
+      "painel": "https://carvalhoo3.github.io/rendimento-real-poupanca-cdi/painel.html",
+      "categoria": "Para uso pessoal",
+      "em_breve": false
+    },
+    {
+      "slug": "gastos-por-categoria",
+      "titulo": "Gastos por categoria: extrato do banco com SQL, Python e painel",
+      "frase": "Ferramenta que lê o extrato do banco em CSV, separa os gastos por categoria e acha as cobranças fixas. O exemplo usa dados fictícios: um extrato de 12 meses gerado para teste.",
+      "destaques": [
+        { "numero": "9", "texto": "cobranças fixas ainda ativas no exemplo, somando R$ 2.069,39 por mês" },
+        { "numero": "57,0%", "texto": "dos gastos do exemplo em Moradia, Mercado e Transporte" },
+        { "numero": "6,2%", "texto": "dos gastos sem categoria, apontados para criar regras novas" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "github": "https://github.com/CarvalhoO3/gastos-por-categoria",
+      "painel": "https://carvalhoo3.github.io/gastos-por-categoria/painel.html",
+      "categoria": "Para uso pessoal",
+      "em_breve": false
+    },
+    {
+      "slug": "reclamacoes-consumidor",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/reclamacoes-consumidor",
+      "painel": "",
+      "categoria": "Análise",
+      "em_breve": true
+    },
+    {
+      "slug": "contas-a-receber-pme",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/contas-a-receber-pme",
+      "painel": "",
+      "categoria": "Para empresas",
+      "em_breve": true
+    }
+  ]
+}

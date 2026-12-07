@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luan Carvalho | Analista de dados: SQL, Python e Power BI</title>
+  <meta name="description" content="Portfólio de Luan Carvalho, analista de dados júnior em Amparo (SP). Projetos com SQL, Python e painéis. Procura vaga ou estágio em dados em Campinas ou remoto.">
+  <link rel="canonical" href="https://carvalhoo3.github.io/">
+  <meta name="theme-color" content="#ECEEE9">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://carvalhoo3.github.io/">
+  <meta property="og:title" content="Luan Carvalho | Analista de dados">
+  <meta property="og:description" content="Projetos de análise de dados com SQL, Python e painéis. Procurando vaga ou estágio em dados em Campinas ou remoto.">
+  <meta property="og:image" content="https://carvalhoo3.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Luan Carvalho, analista de dados, ao lado de um gráfico de barras em 3D">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+  <link rel="stylesheet" href="css/estilo.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Luan Carvalho",
+    "jobTitle": "Analista de Dados Júnior",
+    "address": { "@type": "PostalAddress", "addressLocality": "Amparo", "addressRegion": "SP", "addressCountry": "BR" },
+    "url": "https://carvalhoo3.github.io/",
+    "sameAs": ["https://github.com/CarvalhoO3", "https://www.linkedin.com/in/luan-carvalh0/"]
+  }
+  </script>
+
+  <script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js" } }
+  </script>
+  <script>
+    // Se a cena 3D não aparecer em 4 s (sem WebGL, CDN fora do ar), mostra a imagem de reserva.
+    setTimeout(function () {
+      var r = document.documentElement;
+      if (!r.classList.contains('com-3d')) r.classList.add('sem-3d');
+    }, 4000);
+  </script>
+  <script type="module" src="js/cena.js" onerror="document.documentElement.classList.add('sem-3d')"></script>
+  <script type="module" src="js/projetos.js"></script>
+  <noscript><style>.reserva { display: block; } .cena { display: none; }</style></noscript>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cabecalho">
+    <a class="marca" href="#topo" aria-label="Luan Carvalho, início">
+      <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="16" width="6" height="12" fill="currentColor"/><rect x="13" y="9" width="6" height="19" fill="#F2C230"/><rect x="22" y="4" width="6" height="24" fill="currentColor"/></svg>
+      <span>Luan Carvalho</span>
+    </a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="topo" id="topo" aria-labelledby="nome">
+      <div class="topo-visual">
+        <canvas class="cena" aria-hidden="true"></canvas>
+        <img class="reserva" src="img/hero-reserva.png" alt="" width="1280" height="900" loading="lazy" decoding="async">
+      </div>
+      <div class="topo-texto">
+        <p class="cargo">Analista de dados júnior</p>
+        <h1 id="nome" class="nome"><span class="linha"><span>Luan</span></span> <span class="linha"><span>Carvalho</span></span></h1>
+        <p class="resumo">Escrevo consultas em SQL, analiso dados com Python e monto painéis em Power BI. Antes de dados, trabalhei na operação, no administrativo e na logística.</p>
+        <div class="acoes">
+          <a class="botao botao-principal" href="#projetos">Ver projetos</a>
+          <a class="botao" href="https://github.com/CarvalhoO3" rel="me">GitHub</a>
+          <a class="botao" href="https://www.linkedin.com/in/luan-carvalh0/" rel="me">LinkedIn</a>
+          <a class="botao" href="mailto:lukeluan242@gmail.com">E-mail</a>
+        </div>
+        <p class="status">Procuro vaga ou estágio em dados em Campinas ou remoto. Moro em Amparo (SP).</p>
+      </div>
+    </section>
+
+    <section class="secao" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="secao-cabeca">
+        <h2 id="titulo-projetos">Projetos</h2>
+        <p>Cada projeto tem o código, as consultas SQL e as conclusões no GitHub.</p>
+      </div>
+      <div class="secao-corpo">
+        <div class="filtros" role="group" aria-label="Filtrar projetos por tipo" hidden></div>
+        <div class="lista-projetos">
+          <noscript><p>Veja os projetos no <a href="https://github.com/CarvalhoO3">GitHub</a>.</p></noscript>
+        </div>
+        <p class="aviso" role="status">Carregando projetos.</p>
+      </div>
+    </section>
+
+    <section class="secao" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="secao-cabeca">
+        <h2 id="titulo-sobre">Sobre</h2>
+      </div>
+      <div class="secao-corpo">
+        <p class="texto-grande">Sou analista de dados júnior numa empresa de e-commerce. Antes, na indústria, automatizei relatórios com Python a partir dos dados do ERP TOTVS.</p>
+        <p>Comecei na operação, passando pelo administrativo e pela logística. Hoje curso Ciência da Computação e procuro vaga ou estágio em dados, em Campinas ou remoto.</p>
+        <h3 class="subtitulo">Caminho até aqui</h3>
+        <ol class="caminho">
+          <li><span class="caminho-titulo">Operação, administrativo e logística</span></li>
+          <li><span class="caminho-titulo">Indústria</span> <span class="caminho-texto">Relatórios automatizados com Python a partir do ERP TOTVS.</span></li>
+          <li><span class="caminho-titulo">Analista de Dados Júnior</span> <span class="caminho-texto">Empresa de e-commerce, cargo atual.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao" id="ferramentas" aria-labelledby="titulo-ferramentas">
+      <div class="secao-cabeca">
+        <h2 id="titulo-ferramentas">Ferramentas</h2>
+      </div>
+      <div class="secao-corpo">
+        <dl class="grupos">
+          <div><dt>Consulta e análise</dt><dd>SQL, Python, pandas, Excel</dd></div>
+          <div><dt>Painéis</dt><dd>Power BI</dd></div>
+          <div><dt>Automação e integração</dt><dd>n8n, APIs</dd></div>
+          <div><dt>Versionamento</dt><dd>Git</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao" id="certificados" aria-labelledby="titulo-certificados">
+      <div class="secao-cabeca">
+        <h2 id="titulo-certificados">Certificados</h2>
+      </div>
+      <div class="secao-corpo">
+        <dl class="grupos">
+          <div><dt>FGV</dt><dd>Introdução à Ciência de Dados</dd><dd>Excel para Ciência de Dados Avançado</dd></div>
+          <div><dt>Cisco</dt><dd>Data Science Essentials with Python</dd></div>
+          <div><dt>DIO</dt><dd>Python e Estruturas de Dados</dd></div>
+          <div><dt>TOTVS</dt><dd>Fundamentos de Engenharia de Dados e Machine Learning</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao" id="formacao" aria-labelledby="titulo-formacao">
+      <div class="secao-cabeca">
+        <h2 id="titulo-formacao">Formação</h2>
+      </div>
+      <div class="secao-corpo">
+        <p class="texto-grande">Ciência da Computação na UniFAJ</p>
+        <p>Cursando o 5º de 8 semestres. Conclusão prevista para dezembro de 2027.</p>
+      </div>
+    </section>
+
+    <section class="secao contato" id="contato" aria-labelledby="titulo-contato">
+      <div class="secao-cabeca">
+        <h2 id="titulo-contato">Contato</h2>
+      </div>
+      <div class="secao-corpo">
+        <p>Para falar sobre uma vaga ou um projeto, me mande um e-mail.</p>
+        <a class="email" href="mailto:lukeluan242@gmail.com">lukeluan242@gmail.com</a>
+        <ul class="redes">
+          <li><a href="https://www.linkedin.com/in/luan-carvalh0/" rel="me">LinkedIn</a></li>
+          <li><a href="https://github.com/CarvalhoO3" rel="me">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Luan Carvalho, Amparo (SP)</p>
+    <a href="#topo">Voltar ao topo</a>
+  </footer>
+</body>
+</html>
