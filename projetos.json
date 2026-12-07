@@ -77,14 +77,18 @@
     },
     {
       "slug": "reclamacoes-consumidor",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Reclamações no Consumidor.gov.br: quem resolve e em quanto tempo",
+      "frase": "Reclamações finalizadas de dez/25 a nov/26, com dados abertos da Senacon. As perguntas foram respondidas com consultas SQL comentadas.",
+      "destaques": [
+        { "numero": "4,28 mi", "texto": "de reclamações analisadas (4.278.888)" },
+        { "numero": "37,7%", "texto": "resolvidas entre os consumidores que avaliaram, contra 80,9% no índice recalculado pelo método oficial" },
+        { "numero": "95,3%", "texto": "das reclamações respondidas pelas empresas" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
       "github": "https://github.com/CarvalhoO3/reclamacoes-consumidor",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/reclamacoes-consumidor/painel.html",
       "categoria": "Análise",
-      "em_breve": true
+      "em_breve": false
     },
     {
       "slug": "contas-a-receber-pme",
