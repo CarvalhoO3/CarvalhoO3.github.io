@@ -92,14 +92,18 @@
     },
     {
       "slug": "contas-a-receber-pme",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Contas a receber: aging, DSO e previsão de caixa",
+      "frase": "Painel de contas a receber de uma distribuidora fictícia com 150 clientes e cerca de 4 mil faturas, com SQL comentado, previsão de 8 semanas e kit para o Power BI. Os dados são gerados por um script para teste.",
+      "destaques": [
+        { "numero": "23,6%", "texto": "do saldo a receber já vencido na data de corte (R$ 304 mil)" },
+        { "numero": "68,8%", "texto": "do atraso concentrado em 24 clientes, 16% da carteira" },
+        { "numero": "1,4%", "texto": "de erro no total da previsão de 8 semanas, testada contra o realizado" }
+      ],
+      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
       "github": "https://github.com/CarvalhoO3/contas-a-receber-pme",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/contas-a-receber-pme/painel.html",
       "categoria": "Para empresas",
-      "em_breve": true
+      "em_breve": false
     }
   ]
 }
