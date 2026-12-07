@@ -5,105 +5,505 @@
       "titulo": "Análise de vendas de e-commerce com SQL, Python e painel",
       "frase": "Dados públicos de cerca de 100 mil pedidos de um marketplace brasileiro, de jan/2017 a ago/2018: faturamento, ticket médio, atraso na entrega e recompra.",
       "destaques": [
-        { "numero": "97.905", "texto": "pedidos analisados" },
-        { "numero": "4,28", "texto": "nota média dos pedidos entregues no prazo; com 8 dias ou mais de atraso, cai para 1,69" },
-        { "numero": "3,0%", "texto": "dos clientes compraram de novo" }
+        {
+          "numero": "97.905",
+          "texto": "pedidos analisados"
+        },
+        {
+          "numero": "4,28",
+          "texto": "nota média dos pedidos entregues no prazo; com 8 dias ou mais de atraso, cai para 1,69"
+        },
+        {
+          "numero": "3,0%",
+          "texto": "dos clientes compraram de novo"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/analise-vendas-ecommerce",
       "painel": "https://carvalhoo3.github.io/analise-vendas-ecommerce/painel.html",
       "categoria": "Para empresas",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": true,
+      "perfil": "97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel",
+      "perfil_en": "97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard"
     },
     {
       "slug": "preco-combustiveis-campinas",
       "titulo": "Onde abastecer mais barato em Campinas e região",
       "frase": "Preços de gasolina comum e etanol coletados pela ANP em 422 postos de 10 cidades da região, de dez/2024 a nov/2026.",
       "destaques": [
-        { "numero": "23.313", "texto": "preços analisados" },
-        { "numero": "R$ 1,12", "texto": "por litro entre a média do posto mais caro e a do mais barato de Campinas, cerca de R$ 56 num tanque de 50 litros" },
-        { "numero": "22", "texto": "dos 24 meses com o etanol custando até 70% do preço da gasolina" }
+        {
+          "numero": "23.313",
+          "texto": "preços analisados"
+        },
+        {
+          "numero": "R$ 1,12",
+          "texto": "por litro entre a média do posto mais caro e a do mais barato de Campinas, cerca de R$ 56 num tanque de 50 litros"
+        },
+        {
+          "numero": "22",
+          "texto": "dos 24 meses com o etanol custando até 70% do preço da gasolina"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/preco-combustiveis-campinas",
       "painel": "https://carvalhoo3.github.io/preco-combustiveis-campinas/painel.html",
       "categoria": "Análise",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": true,
+      "perfil": "preços da ANP em 422 postos de Campinas e região, SQL e painel",
+      "perfil_en": "fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard"
     },
     {
       "slug": "painel-rh-rotatividade",
       "titulo": "Painel de RH: quem sai, onde e quem tem mais risco",
       "frase": "Rotatividade de funcionários com a base pública IBM HR Analytics, uma base fictícia criada pela IBM para estudo, com 1.470 funcionários.",
       "destaques": [
-        { "numero": "16,1%", "texto": "de taxa de saída geral (237 de 1.470 funcionários)" },
-        { "numero": "30,5%", "texto": "de saída entre quem faz hora extra, contra 10,4% de quem não faz" },
-        { "numero": "81,3%", "texto": "saíram entre os 32 funcionários com os três fatores de risco" }
+        {
+          "numero": "16,1%",
+          "texto": "de taxa de saída geral (237 de 1.470 funcionários)"
+        },
+        {
+          "numero": "30,5%",
+          "texto": "de saída entre quem faz hora extra, contra 10,4% de quem não faz"
+        },
+        {
+          "numero": "81,3%",
+          "texto": "saíram entre os 32 funcionários com os três fatores de risco"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "numpy", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/painel-rh-rotatividade",
       "painel": "https://carvalhoo3.github.io/painel-rh-rotatividade/painel.html",
       "categoria": "Para empresas",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": false,
+      "perfil": "rotatividade de funcionários, fatores de risco e regressão logística",
+      "perfil_en": "employee turnover, risk factors and logistic regression"
     },
     {
       "slug": "rendimento-real-poupanca-cdi",
       "titulo": "Poupança x CDI descontando a inflação, de jan/2016 a out/2026",
       "frase": "Rendimento real da poupança e do CDI calculado com séries oficiais do Banco Central (poupança, CDI e IPCA). Análise de dados históricos, não é recomendação de investimento.",
       "destaques": [
-        { "numero": "71,5%", "texto": "de inflação (IPCA) somada no período" },
-        { "numero": "11,5%", "texto": "de ganho real da poupança no período; o CDI bruto teve 59,0%" },
-        { "numero": "44", "texto": "dos 130 meses com a poupança rendendo menos que a inflação" }
+        {
+          "numero": "71,5%",
+          "texto": "de inflação (IPCA) somada no período"
+        },
+        {
+          "numero": "11,5%",
+          "texto": "de ganho real da poupança no período; o CDI bruto teve 59,0%"
+        },
+        {
+          "numero": "44",
+          "texto": "dos 130 meses com a poupança rendendo menos que a inflação"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi",
       "painel": "https://carvalhoo3.github.io/rendimento-real-poupanca-cdi/painel.html",
       "categoria": "Para uso pessoal",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": false,
+      "perfil": "poupança x CDI descontando a inflação, séries do Banco Central",
+      "perfil_en": "savings vs. CDI after inflation, Brazilian Central Bank series"
     },
     {
       "slug": "gastos-por-categoria",
       "titulo": "Gastos por categoria: extrato do banco com SQL, Python e painel",
       "frase": "Ferramenta que lê o extrato do banco em CSV, separa os gastos por categoria e acha as cobranças fixas. O exemplo usa dados fictícios: um extrato de 12 meses gerado para teste.",
       "destaques": [
-        { "numero": "9", "texto": "cobranças fixas ainda ativas no exemplo, somando R$ 2.069,39 por mês" },
-        { "numero": "57,0%", "texto": "dos gastos do exemplo em Moradia, Mercado e Transporte" },
-        { "numero": "6,2%", "texto": "dos gastos sem categoria, apontados para criar regras novas" }
+        {
+          "numero": "9",
+          "texto": "cobranças fixas ainda ativas no exemplo, somando R$ 2.069,39 por mês"
+        },
+        {
+          "numero": "57,0%",
+          "texto": "dos gastos do exemplo em Moradia, Mercado e Transporte"
+        },
+        {
+          "numero": "6,2%",
+          "texto": "dos gastos sem categoria, apontados para criar regras novas"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/gastos-por-categoria",
       "painel": "https://carvalhoo3.github.io/gastos-por-categoria/painel.html",
       "categoria": "Para uso pessoal",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": false,
+      "perfil": "separa o extrato do banco por categoria e acha cobranças fixas",
+      "perfil_en": "splits a bank statement into categories and finds recurring charges"
     },
     {
       "slug": "reclamacoes-consumidor",
       "titulo": "Reclamações no Consumidor.gov.br: quem resolve e em quanto tempo",
       "frase": "Reclamações finalizadas de dez/25 a nov/26, com dados abertos da Senacon. As perguntas foram respondidas com consultas SQL comentadas.",
       "destaques": [
-        { "numero": "4,28 mi", "texto": "de reclamações analisadas (4.278.888)" },
-        { "numero": "37,7%", "texto": "resolvidas entre os consumidores que avaliaram, contra 80,9% no índice recalculado pelo método oficial" },
-        { "numero": "95,3%", "texto": "das reclamações respondidas pelas empresas" }
+        {
+          "numero": "4,28 mi",
+          "texto": "de reclamações analisadas (4.278.888)"
+        },
+        {
+          "numero": "37,7%",
+          "texto": "resolvidas entre os consumidores que avaliaram, contra 80,9% no índice recalculado pelo método oficial"
+        },
+        {
+          "numero": "95,3%",
+          "texto": "das reclamações respondidas pelas empresas"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/reclamacoes-consumidor",
       "painel": "https://carvalhoo3.github.io/reclamacoes-consumidor/painel.html",
       "categoria": "Análise",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": true,
+      "perfil": "4,3 milhões de reclamações do Consumidor.gov.br, SQL e painel interativo",
+      "perfil_en": "4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard"
     },
     {
       "slug": "contas-a-receber-pme",
       "titulo": "Contas a receber: aging, DSO e previsão de caixa",
       "frase": "Painel de contas a receber de uma distribuidora fictícia com 150 clientes e cerca de 4 mil faturas, com SQL comentado, previsão de 8 semanas e kit para o Power BI. Os dados são gerados por um script para teste.",
       "destaques": [
-        { "numero": "23,6%", "texto": "do saldo a receber já vencido na data de corte (R$ 304 mil)" },
-        { "numero": "68,8%", "texto": "do atraso concentrado em 24 clientes, 16% da carteira" },
-        { "numero": "1,4%", "texto": "de erro no total da previsão de 8 semanas, testada contra o realizado" }
+        {
+          "numero": "23,6%",
+          "texto": "do saldo a receber já vencido na data de corte (R$ 304 mil)"
+        },
+        {
+          "numero": "68,8%",
+          "texto": "do atraso concentrado em 24 clientes, 16% da carteira"
+        },
+        {
+          "numero": "1,4%",
+          "texto": "de erro no total da previsão de 8 semanas, testada contra o realizado"
+        }
       ],
-      "tecnologias": ["SQL", "Python", "pandas", "matplotlib"],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/contas-a-receber-pme",
       "painel": "https://carvalhoo3.github.io/contas-a-receber-pme/painel.html",
       "categoria": "Para empresas",
-      "em_breve": false
+      "em_breve": false,
+      "destaque": false,
+      "perfil": "contas a receber de uma distribuidora fictícia, aging, DSO e previsão de caixa",
+      "perfil_en": "accounts receivable of a fictional distributor, aging, DSO and cash forecast"
+    },
+    {
+      "slug": "retencao-clientes-varejo",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/retencao-clientes-varejo",
+      "painel": "",
+      "categoria": "Para empresas",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "campanha-telemarketing-banco",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/campanha-telemarketing-banco",
+      "painel": "",
+      "categoria": "Para empresas",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "conversao-loja-online",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/conversao-loja-online",
+      "painel": "",
+      "categoria": "Para empresas",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "previsao-demanda-bicicletas",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/previsao-demanda-bicicletas",
+      "painel": "",
+      "categoria": "Para empresas",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "cancelamento-reservas-hotel",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/cancelamento-reservas-hotel",
+      "painel": "",
+      "categoria": "Para empresas",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "dengue-campinas",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/dengue-campinas",
+      "painel": "",
+      "categoria": "Dados públicos do Brasil",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "acidentes-rodovias-prf",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/acidentes-rodovias-prf",
+      "painel": "",
+      "categoria": "Dados públicos do Brasil",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "emprego-formal-campinas",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/emprego-formal-campinas",
+      "painel": "",
+      "categoria": "Dados públicos do Brasil",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "ideb-escolas-campinas",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/ideb-escolas-campinas",
+      "painel": "",
+      "categoria": "Dados públicos do Brasil",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "clima-campinas-inmet",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/clima-campinas-inmet",
+      "painel": "",
+      "categoria": "Dados públicos do Brasil",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "inflacao-por-item-ipca",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/inflacao-por-item-ipca",
+      "painel": "",
+      "categoria": "Economia",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "cambio-dolar-ptax",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/cambio-dolar-ptax",
+      "painel": "",
+      "categoria": "Economia",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "juros-cartao-cheque-especial",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/juros-cartao-cheque-especial",
+      "painel": "",
+      "categoria": "Economia",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "tesouro-direto-taxas",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/tesouro-direto-taxas",
+      "painel": "",
+      "categoria": "Economia",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "tarifa-energia-aneel",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/tarifa-energia-aneel",
+      "painel": "",
+      "categoria": "Economia",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "monitor-economia-automatico",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/monitor-economia-automatico",
+      "painel": "",
+      "categoria": "Engenharia de dados",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "qualidade-dados-publicos",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/qualidade-dados-publicos",
+      "painel": "",
+      "categoria": "Engenharia de dados",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "pib-municipios-sp-sql",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/pib-municipios-sp-sql",
+      "painel": "",
+      "categoria": "Engenharia de dados",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "nomes-brasil-ibge",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/nomes-brasil-ibge",
+      "painel": "",
+      "categoria": "Engenharia de dados",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
+    },
+    {
+      "slug": "empresas-abertas-campinas",
+      "titulo": "",
+      "frase": "",
+      "destaques": [],
+      "tecnologias": [],
+      "github": "https://github.com/CarvalhoO3/empresas-abertas-campinas",
+      "painel": "",
+      "categoria": "Engenharia de dados",
+      "destaque": false,
+      "perfil": "",
+      "perfil_en": "",
+      "em_breve": true
     }
   ]
 }

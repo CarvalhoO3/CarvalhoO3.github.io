@@ -1,7 +1,14 @@
-// Lê projetos.json e monta a lista. Projetos com "em_breve": true ficam escondidos.
-const lista = document.querySelector('.lista-projetos');
-const filtros = document.querySelector('.filtros');
-const status = document.querySelector('.aviso[role="status"]');
+// Os cartões já vêm no HTML (gerados pelo projetos.py a partir do projetos.json).
+// Aqui só entram a busca, os filtros por tipo e ferramenta e a contagem.
+const area = document.querySelector('.filtros-area');
+const itens = [...document.querySelectorAll('.lista-projetos .item')];
+const contagem = document.querySelector('.contagem');
+const vitrine = document.querySelector('.vitrine');
+
+const CATEGORIAS = ['Para empresas', 'Dados públicos do Brasil', 'Economia', 'Engenharia de dados', 'Análise', 'Para uso pessoal'];
+const FERRAMENTAS = ['SQL', 'Python', 'Power BI', 'Automação'];
+
+const normal = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 function el(tag, classe, texto) {
   const n = document.createElement(tag);
@@ -10,92 +17,106 @@ function el(tag, classe, texto) {
   return n;
 }
 
-function linkGithub() {
-  const a = el('a', '', 'GitHub');
-  a.href = 'https://github.com/CarvalhoO3';
-  return a;
-}
+if (area && itens.length > 1) {
+  const total = itens.length;
+  const dados = itens.map((li) => ({
+    li,
+    categoria: li.dataset.categoria,
+    ferramentas: li.dataset.ferramentas ? li.dataset.ferramentas.split('|') : [],
+    texto: normal(li.textContent),
+  }));
+  const estado = { busca: '', categoria: null, ferramenta: null };
 
-function cartao(p) {
-  const art = el('article', 'projeto');
-  art.dataset.categoria = p.categoria || '';
-  if (p.categoria) art.append(el('p', 'projeto-tipo', p.categoria));
-  art.append(el('h3', '', p.titulo));
-  if (p.frase) art.append(el('p', 'projeto-frase', p.frase));
+  // Busca
+  const busca = el('div', 'busca');
+  const rotulo = el('label', '', 'Buscar projeto');
+  rotulo.htmlFor = 'busca-projetos';
+  const campo = el('input');
+  campo.type = 'search';
+  campo.id = 'busca-projetos';
+  campo.placeholder = 'Ex.: Campinas, churn, Power BI';
+  campo.autocomplete = 'off';
+  busca.append(rotulo, campo);
 
-  if (p.destaques && p.destaques.length) {
-    const ul = el('ul', 'destaques');
-    for (const d of p.destaques) {
-      const li = el('li');
-      li.append(el('span', 'destaque-numero', d.numero), el('span', 'destaque-texto', d.texto));
-      ul.append(li);
+  // Grupo de botões (um escolhido por vez; "Todos" limpa)
+  function grupo(titulo, todos, opcoes, chave, contar) {
+    const fs = el('fieldset', 'filtros');
+    fs.append(el('legend', '', titulo));
+    const botoes = [];
+    for (const op of [null, ...opcoes]) {
+      const n = op === null ? total : contar(op);
+      if (op !== null && n === 0) continue;
+      const b = el('button', 'filtro');
+      b.type = 'button';
+      b.dataset.valor = op ?? '';
+      b.append(el('span', '', op ?? todos), el('span', 'so-leitor', ', '), el('span', 'filtro-n', String(n)), el('span', 'so-leitor', n === 1 ? ' projeto' : ' projetos'));
+      b.setAttribute('aria-pressed', String(op === null));
+      b.addEventListener('click', () => {
+        estado[chave] = op;
+        for (const x of botoes) x.setAttribute('aria-pressed', String(x === b));
+        aplicar();
+      });
+      botoes.push(b);
+      fs.append(b);
     }
-    art.append(ul);
+    return { fs, botoes, vale: botoes.length > 2 };
   }
+  const gCat = grupo('Tipo', 'Todos', CATEGORIAS, 'categoria', (c) => dados.filter((d) => d.categoria === c).length);
+  const gFer = grupo('Ferramenta', 'Todas', FERRAMENTAS, 'ferramenta', (f) => dados.filter((d) => d.ferramentas.includes(f)).length);
 
-  if (p.tecnologias && p.tecnologias.length) {
-    const ul = el('ul', 'tecnologias');
-    ul.setAttribute('aria-label', 'Tecnologias');
-    for (const t of p.tecnologias) ul.append(el('li', '', t));
-    art.append(ul);
-  }
+  // Nenhum resultado
+  const vazio = el('div', 'vazio');
+  vazio.hidden = true;
+  vazio.append(el('p', '', 'Nenhum projeto com essa busca e esses filtros.'));
+  const limpar = el('button', 'botao', 'Limpar busca e filtros');
+  limpar.type = 'button';
+  limpar.addEventListener('click', () => {
+    campo.value = '';
+    estado.busca = '';
+    estado.categoria = null;
+    estado.ferramenta = null;
+    for (const g of [gCat, gFer]) for (const b of g.botoes) b.setAttribute('aria-pressed', String(b.dataset.valor === ''));
+    aplicar();
+    campo.focus();
+  });
+  vazio.append(limpar);
 
-  const links = el('div', 'projeto-links');
-  if (p.github) {
-    const a = el('a', 'botao botao-principal', 'Ver no GitHub');
-    a.href = p.github;
-    links.append(a);
-  }
-  if (p.painel) {
-    const a = el('a', 'botao', 'Abrir painel');
-    a.href = p.painel;
-    links.append(a);
-  }
-  if (links.childElementCount) art.append(links);
-  return art;
-}
+  area.append(busca);
+  // No celular os botões ocupariam uma tela inteira: ficam num painel que abre e fecha.
+  const mais = el('details', 'mais-filtros');
+  const resumo = el('summary', '', 'Filtrar por tipo e ferramenta');
+  mais.append(resumo);
+  if (gCat.vale) mais.append(gCat.fs);
+  if (gFer.vale) mais.append(gFer.fs);
+  mais.open = matchMedia('(min-width: 60rem)').matches;
+  if (mais.childElementCount > 1) area.append(mais);
+  area.hidden = false;
+  document.querySelector('.lista-projetos').after(vazio);
 
-function montarFiltros(projetos, cartoes) {
-  const categorias = [...new Set(projetos.map((p) => p.categoria).filter(Boolean))];
-  if (categorias.length < 2) return;
-  const botoes = [];
-  const escolher = (cat, botao) => {
-    for (const b of botoes) b.setAttribute('aria-pressed', String(b === botao));
-    for (const c of cartoes) c.hidden = cat !== null && c.dataset.categoria !== cat;
-  };
-  for (const cat of [null, ...categorias]) {
-    const b = el('button', 'filtro', cat || 'Todos');
-    b.type = 'button';
-    b.setAttribute('aria-pressed', String(cat === null));
-    b.addEventListener('click', () => escolher(cat, b));
-    botoes.push(b);
-    filtros.append(b);
-  }
-  filtros.hidden = false;
-}
-
-async function carregar() {
-  try {
-    const resp = await fetch('projetos.json', { cache: 'no-cache' });
-    if (!resp.ok) throw new Error(resp.status);
-    const { projetos } = await resp.json();
-    const prontos = projetos.filter((p) => !p.em_breve && p.titulo);
-    lista.replaceChildren();
-    if (!prontos.length) {
-      status.textContent = 'Os projetos estão sendo publicados. Enquanto isso, veja o ';
-      status.append(linkGithub(), '.');
-      return;
+  function aplicar() {
+    const termos = normal(estado.busca).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const d of dados) {
+      const ok = (!estado.categoria || d.categoria === estado.categoria)
+        && (!estado.ferramenta || d.ferramentas.includes(estado.ferramenta))
+        && termos.every((t) => d.texto.includes(t));
+      d.li.hidden = !ok;
+      if (ok) n += 1;
     }
-    status.textContent = '';
-    status.hidden = true;
-    const cartoes = prontos.map(cartao);
-    lista.append(...cartoes);
-    montarFiltros(prontos, cartoes);
-  } catch {
-    lista.replaceChildren();
-    status.textContent = 'Não deu para carregar a lista de projetos. Todos estão no ';
-    status.append(linkGithub(), '.');
+    const filtrando = termos.length || estado.categoria || estado.ferramenta;
+    contagem.textContent = filtrando
+      ? `${n} de ${total} projetos`
+      : `${total} projetos`;
+    vazio.hidden = n > 0;
+    const ativos = [estado.categoria, estado.ferramenta].filter(Boolean);
+    resumo.textContent = 'Filtrar por tipo e ferramenta' + (ativos.length ? `: ${ativos.join(', ')}` : '');
+    // Com filtro ligado, a lista já mostra o que importa: a faixa de destaque sai do caminho.
+    if (vitrine) vitrine.hidden = Boolean(filtrando);
   }
-}
 
-carregar();
+  let espera;
+  campo.addEventListener('input', () => {
+    clearTimeout(espera);
+    espera = setTimeout(() => { estado.busca = campo.value; aplicar(); }, 150);
+  });
+}
