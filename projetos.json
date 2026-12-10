@@ -1,6 +1,137 @@
 {
   "projetos": [
     {
+      "slug": "margem-viva-estudo",
+      "titulo": "Margem Viva: lucro por anúncio para vendedores do Mercado Livre",
+      "frase": "Produto próprio que construí de ponta a ponta: a Margem Viva mostra ao vendedor do Mercado Livre quais anúncios dão lucro e quais dão prejuízo, e quais produtos fazem o faturamento (curva ABC).",
+      "destaques": [
+        {
+          "numero": "240",
+          "texto": "testes automatizados, todos passando"
+        },
+        {
+          "numero": "8",
+          "texto": "telas de análise"
+        },
+        {
+          "numero": "46",
+          "texto": "commits de 14/10 a 23/11/2026"
+        }
+      ],
+      "tecnologias": [
+        "Firebase (Auth",
+        "Firestore",
+        "Hosting)",
+        "Cloudflare Workers",
+        "API do Mercado Livre",
+        "node:test"
+      ],
+      "github": "https://github.com/CarvalhoO3/margem-viva-estudo",
+      "painel": "https://carvalhoo3.github.io/margem-viva-estudo/",
+      "categoria": "Para empresas",
+      "em_breve": false,
+      "destaque": true,
+      "perfil": "Produto próprio de ponta a ponta: Firebase, Cloudflare Worker, OAuth com o Mercado Livre e 240 testes",
+      "perfil_en": "My own product end to end: Firebase, Cloudflare Worker, Mercado Livre OAuth and 240 tests"
+    },
+    {
+      "slug": "teste-ab-decisao",
+      "titulo": "Teste A/B do jeito certo: da pergunta à decisão",
+      "frase": "Análise de 22.743 testes A/B reais de títulos do Upworthy (base aberta, CC BY 4.0) seguindo o processo de uma equipe de experimentação: hipótese e regra de decisão escritas antes de abrir os dados, checagem de qualidade, tamanho de amostra, intervalo de confiança e segmentos com correção de Holm.",
+      "destaques": [
+        {
+          "numero": "−10,7%",
+          "texto": "de cliques com título em forma de pergunta. Decisão: não lançar"
+        },
+        {
+          "numero": "3.530",
+          "texto": "testes com o sorteio quebrado, achados pela checagem de divisão do tráfego"
+        },
+        {
+          "numero": "608.220",
+          "texto": "visitantes por versão para ver um efeito de 5%"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "scipy",
+        "statsmodels",
+        "matplotlib"
+      ],
+      "github": "https://github.com/CarvalhoO3/teste-ab-decisao",
+      "painel": "https://carvalhoo3.github.io/teste-ab-decisao/painel.html",
+      "categoria": "Análise",
+      "em_breve": false,
+      "destaque": true,
+      "perfil": "2.557 testes A/B reais: checagem de SRM, poder, intervalo de confiança e decisão",
+      "perfil_en": "2,557 real A/B tests: SRM check, power, confidence interval and a launch decision"
+    },
+    {
+      "slug": "pix-municipios-brasil",
+      "titulo": "Pix no Brasil, cidade por cidade: adoção, Campinas e empresas",
+      "frase": "Análise do uso do Pix em 5.570 municípios, de nov/2020 a nov/2026, com dados abertos do Banco Central (licença ODbL) e do Censo 2022 (IBGE).",
+      "destaques": [
+        {
+          "numero": "81,6%",
+          "texto": "dos moradores de Campinas pagaram com Pix em nov/2026"
+        },
+        {
+          "numero": "73,2%",
+          "texto": "no Brasil"
+        },
+        {
+          "numero": "51,1%",
+          "texto": "dos Pix do país já vão para empresas"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
+      "github": "https://github.com/CarvalhoO3/pix-municipios-brasil",
+      "painel": "https://carvalhoo3.github.io/pix-municipios-brasil/painel.html",
+      "categoria": "Dados públicos do Brasil",
+      "em_breve": false,
+      "destaque": false,
+      "perfil": "Pix em 5.570 cidades, 73 meses de dados do Banco Central, SQL e painel com mapa",
+      "perfil_en": "Pix adoption in 5,570 Brazilian cities, 73 months of central bank data, SQL and a map"
+    },
+    {
+      "slug": "raio-x-vendedor-ml",
+      "titulo": "Raio-X do vendedor do Mercado Livre: margem real por anúncio (SQL)",
+      "frase": "Ferramenta que roda no navegador: o vendedor carrega o relatório de vendas do Mercado Livre e o custo de cada SKU, e vê a margem real de cada anúncio depois de tarifa, frete, imposto e custo, com curva ABC, lista de prejuízo e uma sugestão do que fazer (trocar o tipo de anúncio, subir o preço ou pausar).",
+      "destaques": [
+        {
+          "numero": "R$ 16,93",
+          "texto": "de margem real a cada R$ 100 vendidos, na loja de exemplo"
+        },
+        {
+          "numero": "8 de 60",
+          "texto": "SKUs dão prejuízo"
+        },
+        {
+          "numero": "80,2%",
+          "texto": "da receita vem dos 19 SKUs da curva A"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "Playwright"
+      ],
+      "github": "https://github.com/CarvalhoO3/raio-x-vendedor-ml",
+      "painel": "https://carvalhoo3.github.io/raio-x-vendedor-ml/painel.html",
+      "categoria": "Para empresas",
+      "em_breve": false,
+      "destaque": true,
+      "perfil": "Ferramenta no navegador: margem real por anúncio do Mercado Livre, curva ABC e o que fazer",
+      "perfil_en": "Browser tool: real margin per Mercado Livre listing, ABC curve and next steps"
+    },
+    {
       "slug": "analise-vendas-ecommerce",
       "titulo": "Análise de vendas de e-commerce com SQL, Python e painel",
       "frase": "Dados públicos de cerca de 100 mil pedidos de um marketplace brasileiro, de jan/2017 a ago/2018: faturamento, ticket médio, atraso na entrega e recompra.",
