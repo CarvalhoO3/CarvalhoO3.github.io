@@ -622,17 +622,36 @@
     },
     {
       "slug": "emprego-formal-campinas",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Tecnologia paga quanto a mais na entrada? Emprego formal em Campinas",
+      "frase": "Admissões do Novo CAGED em Campinas (nov/25 a out/26) comparando quem entrou em tecnologia e dados com quem entrou em outras ocupações, com o mesmo diploma.",
+      "destaques": [
+        {
+          "numero": "R$ 3.217",
+          "texto": "a mais por mês na entrada em tecnologia com superior completo (IC 95% R$ 2.915 a R$ 3.320)"
+        },
+        {
+          "numero": "1,85 vez",
+          "texto": "a mediana das outras ocupações com o mesmo diploma"
+        },
+        {
+          "numero": "73%",
+          "texto": "das duplas sorteadas em que o admitido de tecnologia ganha mais"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "SQLite",
+        "bootstrap"
+      ],
       "github": "https://github.com/CarvalhoO3/emprego-formal-campinas",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/emprego-formal-campinas/painel.html",
       "categoria": "Dados públicos do Brasil",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Novo CAGED em SQL com janelas: tecnologia paga R$ 3.217 a mais na entrada com o mesmo diploma",
+      "perfil_en": "Novo CAGED in SQL with window functions: tech pays R$ 3,217 more at entry for the same degree",
+      "em_breve": false
     },
     {
       "slug": "ideb-escolas-campinas",
@@ -979,17 +998,36 @@
     },
     {
       "slug": "empresas-abertas-campinas",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "O MEI de Campinas chega menos aos 3 anos de vida?",
+      "frase": "Pipeline que lê 19,2 GB do CNPJ da Receita Federal e compara a sobrevivência de 3 anos do MEI com a de matrizes do mesmo ano e da mesma atividade.",
+      "destaques": [
+        {
+          "numero": "13,6 pontos",
+          "texto": "a menos de sobrevivência de 3 anos para o MEI (IC 95% 12,6 a 14,5)"
+        },
+        {
+          "numero": "19,2 GB",
+          "texto": "de CSV lidos em pedaços, sem passar de 301 MB de memória"
+        },
+        {
+          "numero": "584.997",
+          "texto": "estabelecimentos de Campinas guardados em Parquet"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "Parquet",
+        "SQLite"
+      ],
       "github": "https://github.com/CarvalhoO3/empresas-abertas-campinas",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/empresas-abertas-campinas/painel.html",
       "categoria": "Dados públicos do Brasil",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "19,2 GB do CNPJ em pipeline Python + SQL: o MEI chega 13,6 pontos menos aos 3 anos",
+      "perfil_en": "19.2 GB of Brazil's company registry in a Python + SQL pipeline: MEI survives 3 years 13.6 pts less often",
+      "em_breve": false
     }
   ]
 }
