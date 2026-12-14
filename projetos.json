@@ -938,12 +938,12 @@
         "matplotlib"
       ],
       "github": "https://github.com/CarvalhoO3/nomes-brasil-ibge",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/nomes-brasil-ibge/painel.html",
       "categoria": "Engenharia de dados",
       "destaque": false,
-      "perfil": "API de Nomes do IBGE em SQL: ciclos de moda dos nomes e teste de quem chega antes em SP",
-      "perfil_en": "IBGE names API in SQL: naming fashion cycles and a test of whether São Paulo leads",
-      "em_breve": true
+      "perfil": "API de Nomes do IBGE em SQL: ciclos de moda dos nomes e por que SP tem nomes mais antigos (moda ou migração)",
+      "perfil_en": "IBGE names API in SQL: naming fashion cycles and why São Paulo's names skew older (fashion or migration)",
+      "em_breve": false
     },
     {
       "slug": "empresas-abertas-campinas",
