@@ -35,7 +35,7 @@ if (area && itens.length > 1) {
   const campo = el('input');
   campo.type = 'search';
   campo.id = 'busca-projetos';
-  campo.placeholder = 'Ex.: Campinas, churn, Power BI';
+  campo.placeholder = 'Ex.: Campinas, Pix, Power BI';
   campo.autocomplete = 'off';
   busca.append(rotulo, campo);
 

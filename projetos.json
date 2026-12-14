@@ -31,7 +31,8 @@
       "destaque": false,
       "perfil": "Produto próprio de ponta a ponta: Firebase, Cloudflare Worker, OAuth com o Mercado Livre e 240 testes",
       "perfil_en": "My own product end to end: Firebase, Cloudflare Worker, Mercado Livre OAuth and 240 tests",
-      "tambem_construi": true
+      "tambem_construi": true,
+      "rotulo_painel": "Página"
     },
     {
       "slug": "teste-ab-decisao",
@@ -40,7 +41,7 @@
       "destaques": [
         {
           "numero": "−10,7%",
-          "texto": "de cliques com título em forma de pergunta. Decisão: não lançar"
+          "texto": "na taxa de cliques com título em forma de pergunta. Decisão: não lançar"
         },
         {
           "numero": "3.530",
@@ -70,7 +71,7 @@
         "ordem": 2,
         "destaque": 0,
         "nome_curto": "Teste A/B",
-        "rotulo": "de cliques com título em forma de pergunta",
+        "rotulo": "na taxa de cliques com título em forma de pergunta",
         "pergunta": "Escrever o título em forma de pergunta traz mais cliques?",
         "decisao": "Não lançar a pergunta como regra de redação. A hipótese e a regra de decisão foram escritas antes de abrir os dados.",
         "imagem": "img/vitrine-teste-ab.webp",
@@ -116,7 +117,7 @@
       "destaques": [
         {
           "numero": "R$ 16,93",
-          "texto": "de margem real a cada R$ 100 vendidos, na loja de exemplo"
+          "texto": "de margem real a cada R$ 100 vendidos, na loja de exemplo (dados fictícios)"
         },
         {
           "numero": "8 de 60",
@@ -175,44 +176,45 @@
     },
     {
       "slug": "preco-combustiveis-campinas",
-      "titulo": "Onde abastecer mais barato em Campinas e região",
-      "frase": "Preços de gasolina comum e etanol coletados pela ANP em 422 postos de 10 cidades da região, de dez/2024 a nov/2026.",
+      "titulo": "Preço da bomba em Campinas: pipeline semanal com dbt e DuckDB",
+      "frase": "Pesquisa semanal de preços da ANP em 174 postos de Campinas, de 31/12/2018 a 30/11/2026 (399 semanas), num pipeline com dbt e DuckDB que baixa os dados novos toda terça.",
       "destaques": [
         {
-          "numero": "23.313",
-          "texto": "preços analisados"
+          "numero": "R$ 0,22",
+          "texto": "a menos no litro da gasolina no posto de bandeira branca, contra o bandeirado do mesmo bairro na mesma semana (intervalo de 95%: R$ 0,19 a R$ 0,29)"
         },
         {
-          "numero": "R$ 1,12",
-          "texto": "por litro entre a média do posto mais caro e a do mais barato de Campinas, cerca de R$ 56 num tanque de 50 litros"
+          "numero": "263 de 399",
+          "texto": "semanas com o etanol custando até 70% da gasolina"
         },
         {
-          "numero": "22",
-          "texto": "dos 24 meses com o etanol custando até 70% do preço da gasolina"
+          "numero": "94%",
+          "texto": "das comparações no mesmo bairro e semana com o posto de bandeira branca mais barato na gasolina"
         }
       ],
       "tecnologias": [
         "SQL",
         "Python",
-        "pandas",
-        "matplotlib"
+        "dbt",
+        "DuckDB",
+        "GitHub Actions"
       ],
       "github": "https://github.com/CarvalhoO3/preco-combustiveis-campinas",
       "painel": "https://carvalhoo3.github.io/preco-combustiveis-campinas/painel.html",
       "categoria": "Dados públicos do Brasil",
       "em_breve": false,
       "destaque": true,
-      "perfil": "preços da ANP em 422 postos de Campinas e região, SQL e painel",
-      "perfil_en": "fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard",
+      "perfil": "pesquisa semanal da ANP em 174 postos de Campinas, pipeline com dbt e DuckDB e painel",
+      "perfil_en": "weekly ANP fuel prices from 174 gas stations in Campinas, dbt and DuckDB pipeline and dashboard",
       "vitrine": {
         "ordem": 1,
-        "destaque": 1,
+        "destaque": 0,
         "nome_curto": "Combustíveis em Campinas",
-        "rotulo": "por litro entre a média do posto mais caro e a do mais barato de Campinas",
-        "pergunta": "Quanto o motorista de Campinas economiza escolhendo bem o posto?",
-        "decisao": "Vale comparar o posto antes de abastecer: na mesma cidade, a média do mais caro fica bem acima da do mais barato.",
+        "rotulo": "a menos no litro da gasolina no posto de bandeira branca do mesmo bairro",
+        "pergunta": "Em Campinas, o posto de bandeira branca cobra menos que o bandeirado do mesmo bairro?",
+        "decisao": "Para pagar menos na gasolina, vale procurar o posto de bandeira branca do bairro: ele foi o mais barato em 94% das comparações.",
         "imagem": "img/vitrine-combustiveis.webp",
-        "imagem_alt": "Topo do painel de combustíveis, com Paulínia como a gasolina mais barata e o seletor de cidade"
+        "imagem_alt": "Topo do painel Preço da bomba em Campinas, com R$ 0,22 a menos na bandeira branca e o etanol compensando em 263 de 399 semanas"
       }
     },
     {
@@ -349,7 +351,7 @@
         "nome_curto": "Consumidor.gov.br",
         "rotulo": "resolvidas entre quem avaliou, contra 80,9% no índice oficial",
         "pergunta": "Quantas reclamações as empresas resolvem de verdade?",
-        "decisao": "O índice oficial conta como resolvida a reclamação que o consumidor não avaliou. Para saber se o problema acabou, olho só quem avaliou.",
+        "decisao": "O índice oficial conta como resolvida a reclamação que o consumidor não avaliou. Contando só quem avaliou, menos da metade foi resolvida.",
         "imagem": "img/vitrine-reclamacoes.webp",
         "imagem_alt": "Topo do painel de reclamações, com a divisão de cada 100 reclamações entre resolvida, não resolvida e sem avaliação"
       }
@@ -426,7 +428,7 @@
       "destaques": [
         {
           "numero": "58,0%",
-          "texto": "das vendas mantidas ligando só para os 30% mais prováveis"
+          "texto": "das vendas mantidas ligando só para os 30% mais prováveis, numa simulação com os dados históricos"
         },
         {
           "numero": "19,3%",
@@ -639,7 +641,7 @@
       "destaques": [
         {
           "numero": "14,5%",
-          "texto": "das escolas públicas de anos finais estavam na meta final do INEP em 2025"
+          "texto": "das escolas públicas de anos finais estavam na meta final do ciclo (a de 2021), medida no IDEB 2025"
         },
         {
           "numero": "12,1%",
@@ -738,7 +740,7 @@
       "destaques": [
         {
           "numero": "R$ 1.854",
-          "texto": "a mais por US$ 2.000 no dia mais caro do ano (mediana, 2012 a 2025)"
+          "texto": "a mais por US$ 2.000 no dia mais caro do ano do que no mais barato (mediana, 2012 a 2025)"
         },
         {
           "numero": "37,2%",
@@ -847,7 +849,7 @@
     {
       "slug": "monitor-economia-automatico",
       "titulo": "Monitor da economia: juros altos e inadimplência das famílias",
-      "frase": "Pipeline que baixa toda semana quatro séries do Banco Central (Selic, IBC-Br, inadimplência e endividamento das famílias, licença ODbL) e mede quanto tempo a alta dos juros leva para aparecer nos atrasos.",
+      "frase": "Pipeline que baixa toda semana quatro séries do Banco Central (Selic, IBC-Br, inadimplência e endividamento das famílias, licença ODbL) e mede com quantos meses de distância a Selic e a inadimplência andam mais juntas.",
       "destaques": [
         {
           "numero": "8,20%",
@@ -869,12 +871,12 @@
         "GitHub Actions"
       ],
       "github": "https://github.com/CarvalhoO3/monitor-economia-automatico",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/monitor-economia-automatico/painel.html",
       "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "Pipeline semanal no GitHub Actions com 4 séries do Banco Central, conferência e painel",
       "perfil_en": "Weekly GitHub Actions pipeline with 4 central bank series, checks and a dashboard",
-      "em_breve": true
+      "em_breve": false
     },
     {
       "slug": "qualidade-dados-publicos",

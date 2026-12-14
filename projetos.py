@@ -349,7 +349,7 @@ def link(url, texto, titulo, classe=""):
 def links_html(p):
     partes = []
     if p.get("painel"):
-        partes.append(link(p["painel"], "Painel", p["titulo"]))
+        partes.append(link(p["painel"], p.get("rotulo_painel") or "Painel", p["titulo"]))
     if p.get("github"):
         partes.append(link(p["github"], "Código", p["titulo"]))
     return f'<p class="item-links">{"".join(partes)}</p>' if partes else ""
@@ -425,7 +425,7 @@ def vitrines_html(dados):
 def contar(dados):
     projs = publicados(dados)
     n = {f: sum(f in ferramentas(p) for p in projs) for f in FERRAMENTAS}
-    n["painel"] = sum(bool(p.get("painel")) for p in projs)
+    n["painel"] = sum(bool(p.get("painel")) and not p.get("rotulo_painel") for p in projs)
     return len(projs), n
 
 

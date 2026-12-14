@@ -23,6 +23,7 @@ A página mostra todos os projetos mesmo sem JavaScript. O `js/projetos.js` só 
 | `tecnologias` | lista de ferramentas usadas; dela saem os filtros SQL, Python, Power BI e Automação |
 | `github` | link do repositório |
 | `painel` | link do painel; se ficar vazio, o botão não aparece |
+| `rotulo_painel` | texto do link quando ele abre uma página e não um painel (ex.: `Página`); esse projeto fica fora da contagem de painéis |
 | `categoria` | grupo do índice: `Decisão para empresa`, `Dados públicos do Brasil`, `Economia e dinheiro` ou `Ferramentas e produto` |
 | `destaque` | `true` nos projetos que têm `vitrine` (vai para "Em destaque" no README do perfil) |
 | `vitrine` | só nos 3 do topo: `ordem`, `destaque` (posição do número na lista `destaques`), `nome_curto`, `rotulo`, `pergunta`, `decisao`, `imagem` e `imagem_alt`. Os textos só podem repetir números que já estão no próprio projeto: se não, o `gerar` se recusa |
