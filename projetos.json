@@ -358,101 +358,235 @@
     },
     {
       "slug": "retencao-clientes-varejo",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Retenção de clientes numa loja online: coortes, RFM e recompra",
+      "frase": "Estudo das vendas de uma loja online de presentes do Reino Unido (Online Retail II, UCI, licença CC BY 4.0), de dez/09 a dez/11.",
+      "destaques": [
+        {
+          "numero": "40,5%",
+          "texto": "dos clientes novos voltam a comprar em até 90 dias"
+        },
+        {
+          "numero": "96,2%",
+          "texto": "da receita vem dos 71,5% de clientes que voltaram"
+        },
+        {
+          "numero": "1.012",
+          "texto": "de 4.611 produtos fazem 80% da receita"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/retencao-clientes-varejo",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/retencao-clientes-varejo/painel.html",
       "categoria": "Para empresas",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Coortes de retenção, RFM e curva ABC de uma loja online em SQL, com painel",
+      "perfil_en": "Retention cohorts, RFM and ABC curve for an online store in SQL, with a dashboard",
+      "em_breve": false
     },
     {
       "slug": "campanha-telemarketing-banco",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Telemarketing de banco: lista ordenada e limite de ligações",
+      "frase": "Proposta para a próxima campanha de telemarketing de um banco, a partir de 41.188 clientes de um banco português (base da UCI, CC BY 4.0).",
+      "destaques": [
+        {
+          "numero": "58,0%",
+          "texto": "das vendas mantidas ligando só para os 30% mais prováveis"
+        },
+        {
+          "numero": "19,3%",
+          "texto": "menos ligações parando depois da 4ª tentativa"
+        },
+        {
+          "numero": "65,1%",
+          "texto": "de conversão entre quem comprou na campanha anterior"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "Power BI"
+      ],
       "github": "https://github.com/CarvalhoO3/campanha-telemarketing-banco",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/campanha-telemarketing-banco/painel.html",
       "categoria": "Para empresas",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Pontuação de clientes com regressão logística em numpy, 12 consultas SQL e Power BI",
+      "perfil_en": "Customer scoring with logistic regression in numpy, 12 SQL queries and Power BI",
+      "em_breve": false
     },
     {
       "slug": "conversao-loja-online",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Memorando de conversão: onde a loja online perde a venda",
+      "frase": "Memorando de decisão para uma loja online, com 12.330 sessões de 1 ano (base pública da UCI, CC BY 4.0).",
+      "destaques": [
+        {
+          "numero": "3,9%",
+          "texto": "compram, entre as sessões que não chegam a página com valor"
+        },
+        {
+          "numero": "11,0 p.p.",
+          "texto": "a mais de conversão do visitante novo (p-valor menor que 0,001)"
+        },
+        {
+          "numero": "15,5%",
+          "texto": "das 12.330 sessões da loja viram compra"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/conversao-loja-online",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/conversao-loja-online/painel.html",
       "categoria": "Para empresas",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Memorando de conversão de 12.330 sessões: funções de janela em SQL e teste de proporções",
+      "perfil_en": "Conversion memo on 12,330 sessions: SQL window functions and a proportion test",
+      "em_breve": false
     },
     {
       "slug": "previsao-demanda-bicicletas",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Bicicletas compartilhadas: demanda por hora e previsão do dia seguinte",
+      "frase": "Caderno de análise com 3.292.679 aluguéis da Capital Bikeshare (Washington, 2011 e 2012), base pública da UCI sob licença CC BY 4.0.",
+      "destaques": [
+        {
+          "numero": "886",
+          "texto": "aluguéis às 17h de dia útil em 1 de cada 10 dias de 2012, com média de 656"
+        },
+        {
+          "numero": "16,8%",
+          "texto": "de erro na previsão do dia seguinte com o tempo do dia, contra 17,3% repetindo a semana anterior"
+        },
+        {
+          "numero": "28,9%",
+          "texto": "de erro da mesma previsão sem o tempo do dia"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/previsao-demanda-bicicletas",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/previsao-demanda-bicicletas/painel.html",
       "categoria": "Para empresas",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Demanda por hora em SQL e previsão do dia seguinte contra uma linha de base simples",
+      "perfil_en": "Hourly demand in SQL and a next-day forecast tested against a naive baseline",
+      "em_breve": false
     },
     {
       "slug": "cancelamento-reservas-hotel",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Cancelamento de reservas de hotel: perda estimada e risco por segmento",
+      "frase": "Caso de dois hotéis em Portugal: 119.390 reservas com chegada de jul/15 a ago/17, de dados abertos de um artigo científico (licença CC BY 4.0).",
+      "destaques": [
+        {
+          "numero": "37,0%",
+          "texto": "das reservas foram canceladas"
+        },
+        {
+          "numero": "€ 16,72 mi",
+          "texto": "em diárias das reservas canceladas, 39,1% do valor de todas as reservas (estimativa)"
+        },
+        {
+          "numero": "55,5%",
+          "texto": "de cancelamento nas reservas feitas de 181 a 365 dias antes, contra 9,6% até 7 dias antes"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib",
+        "Power BI"
+      ],
       "github": "https://github.com/CarvalhoO3/cancelamento-reservas-hotel",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/cancelamento-reservas-hotel/painel.html",
       "categoria": "Para empresas",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "119.390 reservas de hotel: perda estimada e risco por segmento, com SQL e Power BI",
+      "perfil_en": "119,390 hotel bookings: estimated loss and risk by segment, with SQL and Power BI",
+      "em_breve": false
     },
     {
       "slug": "dengue-campinas",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Dengue em Campinas: em que mês dá para prever a epidemia (SQL e Python)",
+      "frase": "340.187 casos prováveis de dengue em Campinas em 13 temporadas (2013/14 a 2025/26), das notificações do SINAN, para saber com quanto tempo dá para prever o tamanho da epidemia.",
+      "destaques": [
+        {
+          "numero": "7 semanas",
+          "texto": "de antecedência sobre o pico típico, prevendo com os casos até o fim de fevereiro"
+        },
+        {
+          "numero": "88,5%",
+          "texto": "dos casos de dengue de Campinas vieram de 5 das 13 temporadas"
+        },
+        {
+          "numero": "1,9 vezes",
+          "texto": "de erro típico na previsão de fevereiro, contra 4,0 vezes chutando a média"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/dengue-campinas",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/dengue-campinas/painel.html",
       "categoria": "Dados públicos do Brasil",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "340.187 casos de dengue do SINAN em SQL e uma regressão que prevê a temporada em fevereiro",
+      "perfil_en": "340,187 SINAN dengue cases in SQL and a regression that sizes the season by February",
+      "em_breve": false
     },
     {
       "slug": "acidentes-rodovias-prf",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Rodovias federais: a batida de frente e a noite nas mortes da PRF",
+      "frase": "Reportagem de dados com os 213.497 acidentes que a Polícia Rodoviária Federal registrou de 2023 a 2025.",
+      "destaques": [
+        {
+          "numero": "31,7%",
+          "texto": "das mortes vêm da colisão frontal, só 6,7% dos acidentes"
+        },
+        {
+          "numero": "56%",
+          "texto": "das mortes nas rodovias federais acontecem entre 18h e 6h"
+        },
+        {
+          "numero": "35,3%",
+          "texto": "das mortes nas rodovias federais de SP ficam em só 10 trechos de 10 km"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/acidentes-rodovias-prf",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/acidentes-rodovias-prf/painel.html",
       "categoria": "Dados públicos do Brasil",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "213.497 acidentes da PRF: mortes por tipo, horário e trecho de 10 km, com regressão logística",
+      "perfil_en": "213,497 federal highway crashes: deaths by type, time and 10 km stretch, with logistic regression",
+      "em_breve": false
     },
     {
       "slug": "emprego-formal-campinas",
@@ -470,87 +604,201 @@
     },
     {
       "slug": "ideb-escolas-campinas",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "IDEB em Campinas: 17 de 117 escolas de anos finais na meta (SQL)",
+      "frase": "Levantamento do IDEB de 2005 a 2025 das 212 escolas públicas de Campinas, com as planilhas oficiais do INEP, comparadas com o estado de São Paulo e o Brasil.",
+      "destaques": [
+        {
+          "numero": "14,5%",
+          "texto": "das escolas públicas de anos finais estavam na meta final do INEP em 2025"
+        },
+        {
+          "numero": "12,1%",
+          "texto": "das escolas municipais de anos iniciais na meta (estaduais: 57,4%)"
+        },
+        {
+          "numero": "3 de 3",
+          "texto": "etapas da rede pública com IDEB 2025 abaixo do de 2019"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/ideb-escolas-campinas",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/ideb-escolas-campinas/painel.html",
       "categoria": "Dados públicos do Brasil",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "IDEB de 212 escolas de Campinas de 2005 a 2025, com a queda separada em nota e aprovação",
+      "perfil_en": "IDEB for 212 Campinas schools, 2005 to 2025, with the drop split into test score and pass rate",
+      "em_breve": false
     },
     {
       "slug": "clima-campinas-inmet",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Clima de Campinas com dados do INMET: tendência e calendário de risco",
+      "frase": "Relatório técnico com 18 anos de medições de hora em hora do INMET (2008 a 2025), dado público federal.",
+      "destaques": [
+        {
+          "numero": "+1,10 °C",
+          "texto": "por década na média das máximas na estação de Itapira, a 60 km de Campinas (2008 a 2025)"
+        },
+        {
+          "numero": "25 → 33",
+          "texto": "dias de 34 °C ou mais num ano típico, 2008-2016 contra 2017-2025"
+        },
+        {
+          "numero": "100 → 112",
+          "texto": "dias por ano com umidade abaixo de 30%, nível de atenção"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/clima-campinas-inmet",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/clima-campinas-inmet/painel.html",
       "categoria": "Dados públicos do Brasil",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "18 anos de medições horárias do INMET: tendência com intervalo de 95% e calendário de risco",
+      "perfil_en": "18 years of hourly INMET readings: trend with a 95% interval and a risk calendar",
+      "em_breve": false
     },
     {
       "slug": "inflacao-por-item-ipca",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Inflação item por item: o que subiu e o que pesou no IPCA (SQL)",
+      "frase": "Separei o IPCA nos seus 377 subitens, com a tabela 7060 do IBGE (Brasil e RM de São Paulo, jan/2020 a out/2026), para ver quem mais pesou no orçamento.",
+      "destaques": [
+        {
+          "numero": "20,2%",
+          "texto": "da alta do IPCA de nov/2023 a out/2026 veio de 4 itens: plano de saúde, gasolina, energia e refeição"
+        },
+        {
+          "numero": "56,1%",
+          "texto": "de alta do café moído em 36 meses; o plano de saúde subiu 21,9% e pesou mais"
+        },
+        {
+          "numero": "0,86",
+          "texto": "ponto do IPCA de 36 meses veio do plano de saúde, mais que qualquer outro item"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/inflacao-por-item-ipca",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/inflacao-por-item-ipca/painel.html",
       "categoria": "Economia",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "377 subitens do IPCA em SQL: alta de preço contra peso no orçamento",
+      "perfil_en": "377 IPCA items in SQL: price increase versus weight in the budget",
+      "em_breve": false
     },
     {
       "slug": "cambio-dolar-ptax",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Câmbio e custo de viagem: dólar e euro PTAX de 2012 a 2026",
+      "frase": "Quanto uma viagem de US$ 2.000 custou em reais a cada ano, e quanto esse valor balança dentro do mesmo ano?",
+      "destaques": [
+        {
+          "numero": "R$ 1.854",
+          "texto": "a mais por US$ 2.000 no dia mais caro do ano (mediana, 2012 a 2025)"
+        },
+        {
+          "numero": "37,2%",
+          "texto": "de alta do pacote de US$ 2.000 de 2012 a 2025, já sem a inflação"
+        },
+        {
+          "numero": "18,7%",
+          "texto": "maior alta do dólar em 30 dias, de 25/08/2015 a 24/09/2015"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/cambio-dolar-ptax",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/cambio-dolar-ptax/painel.html",
       "categoria": "Economia",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "PTAX do dólar e do euro de 2012 a 2026 em SQL, com simulador de custo de viagem",
+      "perfil_en": "Dollar and euro PTAX rates from 2012 to 2026 in SQL, with a travel cost simulator",
+      "em_breve": false
     },
     {
       "slug": "juros-cartao-cheque-especial",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Juros do cartão e do cheque especial: SQL e painel com dados do BCB",
+      "frase": "Taxas médias de juros para pessoa física do Banco Central, de mar/2011 a out/2026, por modalidade de crédito, e a taxa de cada instituição em nov/2026.",
+      "destaques": [
+        {
+          "numero": "446,0%",
+          "texto": "ao ano: taxa média do rotativo do cartão em out/2026"
+        },
+        {
+          "numero": "R$ 5.457",
+          "texto": "é o que R$ 1.000 viram em 12 meses na taxa do rotativo, sem o teto da lei"
+        },
+        {
+          "numero": "+0,7%",
+          "texto": "na taxa média do rotativo nos últimos 12 meses contra 2023, após o teto"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/juros-cartao-cheque-especial",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/juros-cartao-cheque-especial/painel.html",
       "categoria": "Economia",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Juros de pessoa física do Banco Central: ranking, teste de permutação e simulador de dívida",
+      "perfil_en": "Brazilian consumer loan rates: ranking, permutation test and a debt simulator",
+      "em_breve": false
     },
     {
       "slug": "tesouro-direto-taxas",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Tesouro Direto: risco de vender antes do vencimento (SQL e Python)",
+      "frase": "Diário de investigação com os preços diários do Tesouro Direto (Tesouro Transparente, licença ODbL), de 2004 a 2026.",
+      "destaques": [
+        {
+          "numero": "24,7%",
+          "texto": "das janelas de 12 meses do IPCA+ com mais de 10 anos terminaram com preço menor que no início"
+        },
+        {
+          "numero": "-40,9%",
+          "texto": "pior variação de preço em 12 meses (Tesouro IPCA+ 2035, jan/2013)"
+        },
+        {
+          "numero": "0 de 811",
+          "texto": "janelas de 12 meses do Tesouro Selic terminaram com perda"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/tesouro-direto-taxas",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/tesouro-direto-taxas/painel.html",
       "categoria": "Economia",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Risco de vender o Tesouro Direto antes do vencimento, em janelas de 12 meses de 2004 a 2026",
+      "perfil_en": "Risk of selling Tesouro Direto bonds early, in 12-month windows from 2004 to 2026",
+      "em_breve": false
     },
     {
       "slug": "tarifa-energia-aneel",
@@ -568,58 +816,133 @@
     },
     {
       "slug": "monitor-economia-automatico",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Monitor da economia: juros altos e inadimplência das famílias",
+      "frase": "Pipeline que baixa toda semana quatro séries do Banco Central (Selic, IBC-Br, inadimplência e endividamento das famílias, licença ODbL) e mede quanto tempo a alta dos juros leva para aparecer nos atrasos.",
+      "destaques": [
+        {
+          "numero": "8,20%",
+          "texto": "da carteira de crédito livre das famílias em atraso em out/26"
+        },
+        {
+          "numero": "+4,50 p.p.",
+          "texto": "de alta da Selic entre set/24 e jun/25"
+        },
+        {
+          "numero": "7 meses",
+          "texto": "de atraso com a maior correlação entre Selic e inadimplência"
+        }
+      ],
+      "tecnologias": [
+        "Python",
+        "pandas",
+        "SQL",
+        "GitHub Actions"
+      ],
       "github": "https://github.com/CarvalhoO3/monitor-economia-automatico",
       "painel": "",
       "categoria": "Engenharia de dados",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
+      "perfil": "Pipeline semanal no GitHub Actions com 4 séries do Banco Central, conferência e painel",
+      "perfil_en": "Weekly GitHub Actions pipeline with 4 central bank series, checks and a dashboard",
       "em_breve": true
     },
     {
       "slug": "qualidade-dados-publicos",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Verificador de qualidade de dados aplicado à cota parlamentar",
+      "frase": "Escrevi um verificador de qualidade em Python que lê qualquer CSV e um arquivo de regras em YAML e devolve uma nota por dimensão e a lista de cada problema.",
+      "destaques": [
+        {
+          "numero": "209.097",
+          "texto": "despesas da cota parlamentar de 2025 conferidas por 22 regras"
+        },
+        {
+          "numero": "4,6%",
+          "texto": "das linhas com pelo menos um problema crítico de qualidade"
+        },
+        {
+          "numero": "R$ 5,43 mi",
+          "texto": "de diferença entre somar o valor do documento ou o líquido"
+        }
+      ],
+      "tecnologias": [
+        "Python",
+        "pandas",
+        "PyYAML",
+        "SQL",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/qualidade-dados-publicos",
       "painel": "",
       "categoria": "Engenharia de dados",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
+      "perfil": "Verificador de qualidade de dados em Python com regras em YAML, testado na cota parlamentar",
+      "perfil_en": "Python data quality checker with YAML rules, tested on congressional expense data",
       "em_breve": true
     },
     {
       "slug": "pib-municipios-sp-sql",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "PIB dos municípios de SP: a riqueza da região de Campinas em SQL",
+      "frase": "Análise do PIB dos 645 municípios de SP de 2010 a 2023 (dados abertos do IBGE), focada na Região Metropolitana de Campinas.",
+      "destaques": [
+        {
+          "numero": "48,1%",
+          "texto": "do PIB da região de Campinas em 2023 vem de Campinas e Paulínia"
+        },
+        {
+          "numero": "20,3%",
+          "texto": "do PIB da região sai de Paulínia, que tem 3,5% dos moradores"
+        },
+        {
+          "numero": "25º → 16º",
+          "texto": "Indaiatuba no ranking do PIB paulista, de 2010 a 2023"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "API do IBGE"
+      ],
       "github": "https://github.com/CarvalhoO3/pib-municipios-sp-sql",
-      "painel": "",
+      "painel": "https://carvalhoo3.github.io/pib-municipios-sp-sql/painel.html",
       "categoria": "Engenharia de dados",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
+      "perfil": "Pipeline da API do IBGE a um banco SQLite, com 11 conferências e 9 consultas sobre o PIB de SP",
+      "perfil_en": "Pipeline from the IBGE API to SQLite, with 11 checks and 9 queries on São Paulo GDP",
+      "em_breve": false
     },
     {
       "slug": "nomes-brasil-ibge",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
+      "titulo": "Nomes do Brasil: ciclos de moda nos dados do Censo 2010 (SQL e Python)",
+      "frase": "Análise de como um nome vira moda e some, com os dados da API de Nomes do IBGE (Censo 2010, dado aberto federal).",
+      "destaques": [
+        {
+          "numero": "75,6%",
+          "texto": "das pessoas chamadas Jessica nasceram nos anos 1990"
+        },
+        {
+          "numero": "71,8%",
+          "texto": "dos nomes comuns têm ano médio de nascimento mais cedo em SP"
+        },
+        {
+          "numero": "10,3x",
+          "texto": "mais comum é Severino na PB do que no Brasil, por habitante"
+        }
+      ],
+      "tecnologias": [
+        "Python",
+        "pandas",
+        "SQL",
+        "matplotlib"
+      ],
       "github": "https://github.com/CarvalhoO3/nomes-brasil-ibge",
       "painel": "",
       "categoria": "Engenharia de dados",
       "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
+      "perfil": "API de Nomes do IBGE em SQL: ciclos de moda dos nomes e teste de quem chega antes em SP",
+      "perfil_en": "IBGE names API in SQL: naming fashion cycles and a test of whether São Paulo leads",
       "em_breve": true
     },
     {
