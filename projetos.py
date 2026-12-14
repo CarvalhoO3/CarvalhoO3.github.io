@@ -383,7 +383,7 @@ def achados_html(dados):
         lis.append(f'<li><a class="achado" href="#vitrine-{e(p["slug"])}">'
                    f'<span class="achado-numero"><span class="grifo">{e(d["numero"])}</span></span>'
                    f'<span class="achado-texto">{e(v["rotulo"])}</span>'
-                   f'<span class="achado-projeto">{e(v["nome_curto"])}'
+                   f'<span class="achado-projeto">{e(v["nome_curto"])} '
                    f'<span class="achado-ferramentas">{e(juntar(ferramentas(p)))}</span></span></a></li>')
     return f'<ul class="achados" aria-label="Três achados">{"".join(lis)}</ul>' if lis else ""
 

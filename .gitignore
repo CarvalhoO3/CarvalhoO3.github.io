@@ -1,3 +1,4 @@
 prints/
 DESIGN-REGISTRO.md
 .playwright-mcp/
+__pycache__/

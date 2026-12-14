@@ -152,7 +152,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 }
 .achado-texto { font-size: var(--texto-pequeno); line-height: 1.4; text-wrap: pretty; }
 .achado-projeto { font-size: 0.875rem; font-weight: 650; color: var(--grafite); }
-.achado-ferramentas { font-weight: 450; margin-left: 0.5rem; }
+.achado-ferramentas { font-weight: 450; margin-left: 0.25rem; }
 
 /* O grifo: passa uma vez sobre os números, da esquerda para a direita */
 .grifo { position: relative; z-index: 0; padding: 0 0.06em; }
@@ -277,7 +277,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .filtro {
   display: inline-flex; align-items: center; gap: 0.5rem;
   min-height: 44px; padding: 0 0.95rem; border-radius: 999px;
-  border: 1.5px solid color-mix(in srgb, var(--tinta) 45%, transparent); background: transparent; color: var(--tinta);
+  border: 1.5px solid color-mix(in srgb, var(--tinta) 60%, transparent); background: transparent; color: var(--tinta);
   font: inherit; font-size: var(--texto-pequeno); font-weight: 600; cursor: pointer;
   transition: background-color var(--rapido) var(--saida), color var(--rapido) var(--saida), transform var(--rapido) var(--saida);
 }
