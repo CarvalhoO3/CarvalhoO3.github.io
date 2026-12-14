@@ -165,5 +165,38 @@ class Destaques(unittest.TestCase):
         self.assertEqual(achados, [{"numero": "1", "texto": "um"}])
 
 
+class Pagina(unittest.TestCase):
+    def projeto(self, **extra):
+        p = {"slug": "x", "titulo": "T", "frase": "F", "categoria": "Decisão para empresa",
+             "github": "https://github.com/CarvalhoO3/x", "tecnologias": ["SQL", "Python"],
+             "destaques": [{"numero": "10%", "texto": "de algo"}, {"numero": "R$ 5", "texto": "por item"}]}
+        p.update(extra)
+        return p
+
+    def test_virgula_dentro_de_parenteses_nao_separa(self):
+        self.assertEqual(pj.tecnologias_de("Tecnologias: Firebase (Auth, Firestore, Hosting), SQL."),
+                         ["Firebase", "SQL"])
+
+    def test_vitrine_aparece_no_topo_e_uma_vez_no_indice(self):
+        v = {"ordem": 1, "destaque": 1, "nome_curto": "X", "rotulo": "por item",
+             "pergunta": "Quanto custa?", "decisao": "Comprar."}
+        dados = {"projetos": [self.projeto(vitrine=v), self.projeto(slug="y")]}
+        self.assertIn("R$ 5", pj.achados_html(dados))
+        self.assertIn('id="vitrine-x"', pj.vitrines_html(dados))
+        indice = pj.bloco_html(dados)
+        self.assertEqual(indice.count('class="item"'), 2)
+        self.assertIn('href="#vitrine-x"', indice)
+
+    def test_vitrine_recusa_numero_sem_fonte(self):
+        v = {"ordem": 1, "destaque": 0, "nome_curto": "X", "rotulo": "de algo, contra 99%",
+             "pergunta": "?", "decisao": "."}
+        with self.assertRaises(SystemExit):
+            pj.achados_html({"projetos": [self.projeto(vitrine=v)]})
+
+    def test_stack_conta_os_projetos(self):
+        dados = {"projetos": [self.projeto(), self.projeto(slug="y", tecnologias=["Firebase"])]}
+        self.assertEqual(pj.stack_frase(dados), "SQL e Python em 1 dos 2 projetos.")
+
+
 if __name__ == "__main__":
     unittest.main()

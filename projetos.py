@@ -24,11 +24,11 @@ INDEX = AQUI / "index.html"
 GITHUB = "https://github.com/CarvalhoO3/"
 PAGES = "https://carvalhoo3.github.io/"
 
-CATEGORIAS = ["Para empresas", "Dados públicos do Brasil", "Economia",
-              "Engenharia de dados", "Análise", "Para uso pessoal"]
-CATEGORIAS_EN = {"Para empresas": "For businesses", "Dados públicos do Brasil": "Brazilian public data",
-                 "Economia": "Economy", "Engenharia de dados": "Data engineering",
-                 "Análise": "Analysis", "Para uso pessoal": "Personal use"}
+# grupos pelo que cada projeto prova (campo "categoria" do projetos.json)
+CATEGORIAS = ["Decisão para empresa", "Dados públicos do Brasil", "Economia e dinheiro",
+              "Ferramentas e produto"]
+CATEGORIAS_EN = {"Decisão para empresa": "Business decisions", "Dados públicos do Brasil": "Brazilian public data",
+                 "Economia e dinheiro": "Economy and money", "Ferramentas e produto": "Tools and product"}
 FERRAMENTAS = ["SQL", "Python", "Power BI", "Automação"]
 # tecnologias que todo painel usa e não ajudam a escolher
 SEM_INTERESSE = {"html", "css", "javascript", "html5", "css3", "html/css", "html/css/javascript"}
@@ -184,10 +184,12 @@ def tecnologias_de(descricao):
     m = re.search(r"Tecnologias:\s*(.+)", descricao)
     if not m:
         return []
-    itens = re.split(r",\s*|;\s*|\s+e\s+", m.group(1).strip().rstrip("."))
+    # tira os parênteses antes de separar: "Firebase (Auth, Firestore)" é um item só
+    lista = re.sub(r"\s*\([^)]*\)", "", m.group(1).strip().rstrip("."))
+    itens = re.split(r",\s*|;\s*|\s+e\s+", lista)
     saida = []
     for it in itens:
-        it = re.sub(r"\s*\(.*?\)", "", it).strip()
+        it = it.strip()
         if "power bi" in it.lower():
             it = "Power BI"
         if it and it.lower() not in SEM_INTERESSE and it not in saida:
@@ -332,39 +334,133 @@ def url_segura(url):
     return url
 
 
+def juntar(itens):
+    """'SQL, Python e Power BI' (sem ponto do meio)."""
+    itens = list(itens)
+    return " e ".join([", ".join(itens[:-1]), itens[-1]]) if len(itens) > 1 else "".join(itens)
+
+
+def link(url, texto, titulo, classe=""):
+    cl = f' class="{classe}"' if classe else ""
+    return (f'<a{cl} href="{e(url_segura(url))}">{e(texto)}'
+            f'<span class="so-leitor">: {e(titulo)}</span></a>')
+
+
 def links_html(p):
     partes = []
-    if p.get("github"):
-        partes.append(f'<a class="botao botao-principal" href="{e(url_segura(p["github"]))}">Ver no GitHub'
-                      f'<span class="so-leitor">: {e(p["titulo"])}</span></a>')
     if p.get("painel"):
-        partes.append(f'<a class="botao" href="{e(url_segura(p["painel"]))}">Abrir painel'
-                      f'<span class="so-leitor">: {e(p["titulo"])}</span></a>')
-    return f'<div class="projeto-links">{"".join(partes)}</div>' if partes else ""
+        partes.append(link(p["painel"], "Painel", p["titulo"]))
+    if p.get("github"):
+        partes.append(link(p["github"], "Código", p["titulo"]))
+    return f'<p class="item-links">{"".join(partes)}</p>' if partes else ""
 
 
-def meta_html(p):
-    fer = ferramentas(p)
-    extra = f'<span class="projeto-ferramentas">{e(" · ".join(fer))}</span>' if fer else ""
-    return f'<p class="projeto-tipo"><span>{e(p.get("categoria"))}</span>{extra}</p>'
+def vitrines(dados):
+    vs = [p for p in publicados(dados) if p.get("vitrine")]
+    return sorted(vs, key=lambda p: p["vitrine"]["ordem"])
 
 
-def cartao_destaque(p):
-    lis = "".join(f'<li><span class="destaque-numero">{e(d["numero"])}</span>'
-                  f'<span class="destaque-texto">{e(d["texto"])}</span></li>' for d in p["destaques"])
-    tecs = "".join(f"<li>{e(t)}</li>" for t in p.get("tecnologias") or [])
-    return (f'<article class="projeto">{meta_html(p)}<h4>{e(p["titulo"])}</h4>'
-            f'<p class="projeto-frase">{e(p.get("frase"))}</p><ul class="destaques">{lis}</ul>'
-            f'<ul class="tecnologias" aria-label="Tecnologias">{tecs}</ul>{links_html(p)}</article>')
+def numero_vitrine(p):
+    return p["destaques"][p["vitrine"]["destaque"]]
+
+
+def conferir_vitrine(p):
+    """Os textos da vitrine só podem repetir números que já estão no próprio projeto."""
+    v = p["vitrine"]
+    base = list(valores([p.get("frase"), p.get("titulo"), p.get("destaques")]))
+    for campo in ("rotulo", "pergunta", "decisao"):
+        faltam = numeros_sem_fonte(v.get(campo, ""), base)
+        if faltam:
+            sys.exit(f"Vitrine de {p['slug']}: número sem fonte em '{campo}': {', '.join(faltam)}")
+
+
+def achados_html(dados):
+    """Os 3 achados do topo: cada um é um link só, para a faixa do projeto mais abaixo."""
+    lis = []
+    for p in vitrines(dados):
+        conferir_vitrine(p)
+        v, d = p["vitrine"], numero_vitrine(p)
+        lis.append(f'<li><a class="achado" href="#vitrine-{e(p["slug"])}">'
+                   f'<span class="achado-numero"><span class="grifo">{e(d["numero"])}</span></span>'
+                   f'<span class="achado-texto">{e(v["rotulo"])}</span>'
+                   f'<span class="achado-projeto">{e(v["nome_curto"])}'
+                   f'<span class="achado-ferramentas">{e(juntar(ferramentas(p)))}</span></span></a></li>')
+    return f'<ul class="achados" aria-label="Três achados">{"".join(lis)}</ul>' if lis else ""
+
+
+def vitrines_html(dados):
+    blocos = []
+    for p in vitrines(dados):
+        v, d = p["vitrine"], numero_vitrine(p)
+        outros = "".join(f'<li><span class="outro-numero">{e(x["numero"])}</span> {e(x["texto"])}</li>'
+                         for i, x in enumerate(p["destaques"]) if i != v["destaque"])
+        img = ""
+        if v.get("imagem"):
+            img = (f'<figure class="vitrine-imagem"><img src="{e(v["imagem"])}" alt="{e(v.get("imagem_alt"))}" '
+                   'width="1120" height="700" loading="lazy" decoding="async"></figure>')
+        botoes = []
+        if p.get("painel"):
+            botoes.append(link(p["painel"], "Abrir painel", p["titulo"], "botao botao-principal"))
+        botoes.append(link(p["github"], "Ver o código no GitHub", p["titulo"], "botao"))
+        blocos.append(
+            f'<article class="vitrine" id="vitrine-{e(p["slug"])}" aria-labelledby="t-{e(p["slug"])}">'
+            f'<div class="vitrine-texto"><h3 id="t-{e(p["slug"])}">{e(p["titulo"])}</h3>'
+            f'<p class="vitrine-pergunta">{e(v["pergunta"])}</p>'
+            f'<p class="vitrine-numero"><span class="grifo">{e(d["numero"])}</span></p>'
+            f'<p class="vitrine-legenda">{e(d["texto"])}</p>'
+            f'<p class="vitrine-decisao">{e(v["decisao"])}</p>'
+            f'<ul class="vitrine-outros">{outros}</ul>'
+            f'<p class="vitrine-ferramentas">{e(juntar(p.get("tecnologias") or []))}</p>'
+            f'<div class="vitrine-links">{"".join(botoes)}</div></div>{img}</article>')
+    tambem = [p for p in publicados(dados) if p.get("tambem_construi")]
+    extra = ""
+    if tambem:
+        itens = "".join(
+            f'<li><a href="#p-{e(p["slug"])}">{e(p["titulo"].split(":")[0])}</a>: '
+            f'{e(p["destaques"][0]["numero"])} {e(p["destaques"][0]["texto"])}</li>' for p in tambem)
+        extra = (f'<div class="tambem"><h3>Também construí</h3><ul>{itens}</ul></div>')
+    return "".join(blocos) + extra
+
+
+def contar(dados):
+    projs = publicados(dados)
+    n = {f: sum(f in ferramentas(p) for p in projs) for f in FERRAMENTAS}
+    n["painel"] = sum(bool(p.get("painel")) for p in projs)
+    return len(projs), n
+
+
+def stack_frase(dados):
+    total, n = contar(dados)
+    if n["SQL"] == n["Python"]:
+        return f"SQL e Python em {n['SQL']} dos {total} projetos."
+    return f"SQL em {n['SQL']} e Python em {n['Python']} dos {total} projetos."
+
+
+def ferramentas_html(dados):
+    total, n = contar(dados)
+    projs = publicados(dados)
+    linhas = [("SQL", f"em {n['SQL']} dos {total} projetos"),
+              ("Python", f"em {n['Python']} dos {total} projetos")]
+    if n["Power BI"]:
+        nomes = [p["titulo"].split(":")[0] for p in projs if "Power BI" in ferramentas(p)]
+        linhas.append(("Power BI", f"em {n['Power BI']}: {juntar(nomes)}"))
+    linhas.append(("Painel que abre no navegador", f"em {n['painel']} dos {total} projetos"))
+    return "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in linhas)
 
 
 def cartao_lista(p):
-    d = (p.get("destaques") or [None])[0]
-    num = (f'<p class="item-numero"><span class="destaque-numero">{e(d["numero"])}</span> '
-           f'<span class="destaque-texto">{e(d["texto"])}</span></p>') if d else ""
-    return (f'<li class="item" data-categoria="{e(p.get("categoria"))}" '
-            f'data-ferramentas="{e("|".join(ferramentas(p)))}">{meta_html(p)}'
-            f'<h4>{e(p["titulo"])}</h4><p class="projeto-frase">{e(p.get("frase"))}</p>'
+    """Uma linha do índice: título, ferramentas, o primeiro número e os links."""
+    fer = ferramentas(p)
+    if p.get("vitrine"):
+        num = (f'<p class="item-numero"><a href="#vitrine-{e(p["slug"])}">no alto da página'
+               f'<span class="so-leitor">: {e(p["titulo"])}</span></a></p>')
+    else:
+        d = (p.get("destaques") or [None])[0]
+        num = (f'<p class="item-numero"><span class="item-n">{e(d["numero"])}</span> '
+               f'<span class="item-legenda">{e(d["texto"])}</span></p>') if d else ""
+    return (f'<li class="item" id="p-{e(p.get("slug"))}" data-categoria="{e(p.get("categoria"))}" '
+            f'data-ferramentas="{e("|".join(fer))}"><div class="item-cabeca"><h4>{e(p["titulo"])}</h4>'
+            f'<p class="item-ferramentas">{e(juntar(p.get("tecnologias") or fer))}</p></div>'
             f'{num}{links_html(p)}</li>')
 
 
@@ -373,22 +469,21 @@ def bloco_html(dados):
     if not projs:
         return ('<p class="aviso">Os projetos estão sendo publicados. Enquanto isso, veja o '
                 '<a href="https://github.com/CarvalhoO3">GitHub</a>.</p>')
-    dest = [p for _, p in ordenar(projs) if p.get("destaque")]
     total = len(projs)
     rotulo = "projeto" if total == 1 else "projetos"
-    vitrine = ""
-    if dest:
-        vitrine = ('<section class="vitrine" aria-labelledby="titulo-destaque">'
-                   '<h3 id="titulo-destaque" class="subtitulo-lista">Em destaque</h3>'
-                   f'<div class="vitrine-lista">{"".join(cartao_destaque(p) for p in dest)}</div></section>')
-    itens = "".join(cartao_lista(p) for _, p in ordenar(projs))
-    pular = ('<a class="ir-lista" href="#titulo-todos">Ver a lista completa</a>' if dest else "")
-    return (f'<div class="localizar"><div class="localizar-cabeca"><p class="contagem" role="status" '
-            f'aria-live="polite" data-total="{total}">{total} {rotulo}</p>{pular}</div>'
-            '<div class="filtros-area" hidden></div></div>'
-            f'{vitrine}<section class="todos" aria-labelledby="titulo-todos">'
-            '<h3 id="titulo-todos" class="subtitulo-lista">Todos os projetos</h3>'
-            f'<ul class="lista-projetos">{itens}</ul></section>')
+    ordem = [p for _, p in ordenar(projs)]
+    grupos = []
+    for i, cat in enumerate(CATEGORIAS + sorted({p.get("categoria") or "" for p in projs} - set(CATEGORIAS))):
+        grupo = [p for p in ordem if (p.get("categoria") or "") == cat]
+        if not grupo:
+            continue
+        nome = cat or "Outros"
+        grupos.append(f'<section class="grupo" aria-labelledby="g-{i}"><h3 id="g-{i}" class="subtitulo-lista">'
+                      f'{e(nome)} <span class="grupo-n">{len(grupo)}</span></h3>'
+                      f'<ul class="lista-projetos">{"".join(cartao_lista(p) for p in grupo)}</ul></section>')
+    return (f'<div class="localizar"><p class="contagem" role="status" aria-live="polite" '
+            f'data-total="{total}">{total} {rotulo}</p><div class="filtros-area" hidden></div></div>'
+            f'<div class="indice">{"".join(grupos)}</div>')
 
 
 MARCA_INI, MARCA_FIM = "<!-- projetos:inicio -->", "<!-- projetos:fim -->"
@@ -403,7 +498,15 @@ def trocar_entre(texto, ini, fim, novo, arquivo):
 
 
 def montar_index(dados):
-    return trocar_entre(INDEX.read_text(encoding="utf-8"), MARCA_INI, MARCA_FIM, bloco_html(dados), INDEX)
+    pagina = INDEX.read_text(encoding="utf-8")
+    pagina = trocar_entre(pagina, MARCA_INI, MARCA_FIM, bloco_html(dados), INDEX)
+    # blocos opcionais da página (topo, vitrines e contagem das ferramentas)
+    for nome, bloco in (("achados", achados_html), ("vitrines", vitrines_html),
+                        ("stack", stack_frase), ("ferramentas", ferramentas_html)):
+        ini, fim = f"<!-- {nome}:inicio -->", f"<!-- {nome}:fim -->"
+        if ini in pagina:
+            pagina = trocar_entre(pagina, ini, fim, bloco(dados), INDEX)
+    return pagina
 
 
 def gerar(dados):

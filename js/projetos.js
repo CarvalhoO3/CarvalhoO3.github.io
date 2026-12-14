@@ -1,11 +1,12 @@
-// Os cartões já vêm no HTML (gerados pelo projetos.py a partir do projetos.json).
-// Aqui só entram a busca, os filtros por tipo e ferramenta e a contagem.
+// As linhas já vêm no HTML (geradas pelo projetos.py a partir do projetos.json).
+// Aqui só entram a busca, os filtros por grupo e ferramenta e a contagem.
 const area = document.querySelector('.filtros-area');
 const itens = [...document.querySelectorAll('.lista-projetos .item')];
 const contagem = document.querySelector('.contagem');
-const vitrine = document.querySelector('.vitrine');
+const grupos = [...document.querySelectorAll('.indice .grupo')];
 
-const CATEGORIAS = ['Para empresas', 'Dados públicos do Brasil', 'Economia', 'Engenharia de dados', 'Análise', 'Para uso pessoal'];
+// os grupos saem do próprio HTML, na ordem em que aparecem
+const CATEGORIAS = [...new Set(itens.map((li) => li.dataset.categoria))];
 const FERRAMENTAS = ['SQL', 'Python', 'Power BI', 'Automação'];
 
 const normal = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -61,7 +62,7 @@ if (area && itens.length > 1) {
     }
     return { fs, botoes, vale: botoes.length > 2 };
   }
-  const gCat = grupo('Tipo', 'Todos', CATEGORIAS, 'categoria', (c) => dados.filter((d) => d.categoria === c).length);
+  const gCat = grupo('Grupo', 'Todos', CATEGORIAS, 'categoria', (c) => dados.filter((d) => d.categoria === c).length);
   const gFer = grupo('Ferramenta', 'Todas', FERRAMENTAS, 'ferramenta', (f) => dados.filter((d) => d.ferramentas.includes(f)).length);
 
   // Nenhum resultado
@@ -84,14 +85,14 @@ if (area && itens.length > 1) {
   area.append(busca);
   // No celular os botões ocupariam uma tela inteira: ficam num painel que abre e fecha.
   const mais = el('details', 'mais-filtros');
-  const resumo = el('summary', '', 'Filtrar por tipo e ferramenta');
+  const resumo = el('summary', '', 'Filtrar por grupo e ferramenta');
   mais.append(resumo);
   if (gCat.vale) mais.append(gCat.fs);
   if (gFer.vale) mais.append(gFer.fs);
   mais.open = matchMedia('(min-width: 60rem)').matches;
   if (mais.childElementCount > 1) area.append(mais);
   area.hidden = false;
-  document.querySelector('.lista-projetos').after(vazio);
+  document.querySelector('.indice').after(vazio);
 
   function aplicar() {
     const termos = normal(estado.busca).split(/\s+/).filter(Boolean);
@@ -109,9 +110,9 @@ if (area && itens.length > 1) {
       : `${total} projetos`;
     vazio.hidden = n > 0;
     const ativos = [estado.categoria, estado.ferramenta].filter(Boolean);
-    resumo.textContent = 'Filtrar por tipo e ferramenta' + (ativos.length ? `: ${ativos.join(', ')}` : '');
-    // Com filtro ligado, a lista já mostra o que importa: a faixa de destaque sai do caminho.
-    if (vitrine) vitrine.hidden = Boolean(filtrando);
+    resumo.textContent = 'Filtrar por grupo e ferramenta' + (ativos.length ? `: ${ativos.join(', ')}` : '');
+    // grupo sem nenhuma linha visível some junto com o título
+    for (const g of grupos) g.hidden = !g.querySelector('.item:not([hidden])');
   }
 
   let espera;

@@ -19,20 +19,19 @@
         }
       ],
       "tecnologias": [
-        "Firebase (Auth",
-        "Firestore",
-        "Hosting)",
+        "Firebase",
         "Cloudflare Workers",
         "API do Mercado Livre",
         "node:test"
       ],
       "github": "https://github.com/CarvalhoO3/margem-viva-estudo",
       "painel": "https://carvalhoo3.github.io/margem-viva-estudo/",
-      "categoria": "Para empresas",
+      "categoria": "Ferramentas e produto",
       "em_breve": false,
-      "destaque": true,
+      "destaque": false,
       "perfil": "Produto próprio de ponta a ponta: Firebase, Cloudflare Worker, OAuth com o Mercado Livre e 240 testes",
-      "perfil_en": "My own product end to end: Firebase, Cloudflare Worker, Mercado Livre OAuth and 240 tests"
+      "perfil_en": "My own product end to end: Firebase, Cloudflare Worker, Mercado Livre OAuth and 240 tests",
+      "tambem_construi": true
     },
     {
       "slug": "teste-ab-decisao",
@@ -62,11 +61,21 @@
       ],
       "github": "https://github.com/CarvalhoO3/teste-ab-decisao",
       "painel": "https://carvalhoo3.github.io/teste-ab-decisao/painel.html",
-      "categoria": "Análise",
+      "categoria": "Decisão para empresa",
       "em_breve": false,
       "destaque": true,
       "perfil": "2.557 testes A/B reais: checagem de SRM, poder, intervalo de confiança e decisão",
-      "perfil_en": "2,557 real A/B tests: SRM check, power, confidence interval and a launch decision"
+      "perfil_en": "2,557 real A/B tests: SRM check, power, confidence interval and a launch decision",
+      "vitrine": {
+        "ordem": 2,
+        "destaque": 0,
+        "nome_curto": "Teste A/B",
+        "rotulo": "de cliques com título em forma de pergunta",
+        "pergunta": "Escrever o título em forma de pergunta traz mais cliques?",
+        "decisao": "Não lançar a pergunta como regra de redação. A hipótese e a regra de decisão foram escritas antes de abrir os dados.",
+        "imagem": "img/vitrine-teste-ab.webp",
+        "imagem_alt": "Topo do painel do teste A/B, com a régua de decisão e o intervalo de confiança abaixo de zero"
+      }
     },
     {
       "slug": "pix-municipios-brasil",
@@ -102,7 +111,7 @@
     },
     {
       "slug": "raio-x-vendedor-ml",
-      "titulo": "Raio-X do vendedor do Mercado Livre: margem real por anúncio (SQL)",
+      "titulo": "Raio-X do vendedor do Mercado Livre: margem real por anúncio",
       "frase": "Ferramenta que roda no navegador: o vendedor carrega o relatório de vendas do Mercado Livre e o custo de cada SKU, e vê a margem real de cada anúncio depois de tarifa, frete, imposto e custo, com curva ABC, lista de prejuízo e uma sugestão do que fazer (trocar o tipo de anúncio, subir o preço ou pausar).",
       "destaques": [
         {
@@ -125,15 +134,16 @@
       ],
       "github": "https://github.com/CarvalhoO3/raio-x-vendedor-ml",
       "painel": "https://carvalhoo3.github.io/raio-x-vendedor-ml/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Ferramentas e produto",
       "em_breve": false,
-      "destaque": true,
+      "destaque": false,
       "perfil": "Ferramenta no navegador: margem real por anúncio do Mercado Livre, curva ABC e o que fazer",
-      "perfil_en": "Browser tool: real margin per Mercado Livre listing, ABC curve and next steps"
+      "perfil_en": "Browser tool: real margin per Mercado Livre listing, ABC curve and next steps",
+      "tambem_construi": true
     },
     {
       "slug": "analise-vendas-ecommerce",
-      "titulo": "Análise de vendas de e-commerce com SQL, Python e painel",
+      "titulo": "Vendas de e-commerce: com atraso na entrega, a nota cai de 4,28 para 1,69",
       "frase": "Dados públicos de cerca de 100 mil pedidos de um marketplace brasileiro, de jan/2017 a ago/2018: faturamento, ticket médio, atraso na entrega e recompra.",
       "destaques": [
         {
@@ -157,9 +167,9 @@
       ],
       "github": "https://github.com/CarvalhoO3/analise-vendas-ecommerce",
       "painel": "https://carvalhoo3.github.io/analise-vendas-ecommerce/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "em_breve": false,
-      "destaque": true,
+      "destaque": false,
       "perfil": "97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel",
       "perfil_en": "97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard"
     },
@@ -189,11 +199,21 @@
       ],
       "github": "https://github.com/CarvalhoO3/preco-combustiveis-campinas",
       "painel": "https://carvalhoo3.github.io/preco-combustiveis-campinas/painel.html",
-      "categoria": "Análise",
+      "categoria": "Dados públicos do Brasil",
       "em_breve": false,
       "destaque": true,
       "perfil": "preços da ANP em 422 postos de Campinas e região, SQL e painel",
-      "perfil_en": "fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard"
+      "perfil_en": "fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard",
+      "vitrine": {
+        "ordem": 1,
+        "destaque": 1,
+        "nome_curto": "Combustíveis em Campinas",
+        "rotulo": "por litro entre a média do posto mais caro e a do mais barato de Campinas",
+        "pergunta": "Quanto o motorista de Campinas economiza escolhendo bem o posto?",
+        "decisao": "Vale comparar o posto antes de abastecer: na mesma cidade, a média do mais caro fica bem acima da do mais barato.",
+        "imagem": "img/vitrine-combustiveis.webp",
+        "imagem_alt": "Topo do painel de combustíveis, com Paulínia como a gasolina mais barata e o seletor de cidade"
+      }
     },
     {
       "slug": "painel-rh-rotatividade",
@@ -222,7 +242,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/painel-rh-rotatividade",
       "painel": "https://carvalhoo3.github.io/painel-rh-rotatividade/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "em_breve": false,
       "destaque": false,
       "perfil": "rotatividade de funcionários, fatores de risco e regressão logística",
@@ -254,7 +274,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi",
       "painel": "https://carvalhoo3.github.io/rendimento-real-poupanca-cdi/painel.html",
-      "categoria": "Para uso pessoal",
+      "categoria": "Economia e dinheiro",
       "em_breve": false,
       "destaque": false,
       "perfil": "poupança x CDI descontando a inflação, séries do Banco Central",
@@ -262,7 +282,7 @@
     },
     {
       "slug": "gastos-por-categoria",
-      "titulo": "Gastos por categoria: extrato do banco com SQL, Python e painel",
+      "titulo": "Gastos por categoria: o extrato do banco separado e as cobranças fixas achadas",
       "frase": "Ferramenta que lê o extrato do banco em CSV, separa os gastos por categoria e acha as cobranças fixas. O exemplo usa dados fictícios: um extrato de 12 meses gerado para teste.",
       "destaques": [
         {
@@ -286,7 +306,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/gastos-por-categoria",
       "painel": "https://carvalhoo3.github.io/gastos-por-categoria/painel.html",
-      "categoria": "Para uso pessoal",
+      "categoria": "Economia e dinheiro",
       "em_breve": false,
       "destaque": false,
       "perfil": "separa o extrato do banco por categoria e acha cobranças fixas",
@@ -318,11 +338,21 @@
       ],
       "github": "https://github.com/CarvalhoO3/reclamacoes-consumidor",
       "painel": "https://carvalhoo3.github.io/reclamacoes-consumidor/painel.html",
-      "categoria": "Análise",
+      "categoria": "Dados públicos do Brasil",
       "em_breve": false,
       "destaque": true,
       "perfil": "4,3 milhões de reclamações do Consumidor.gov.br, SQL e painel interativo",
-      "perfil_en": "4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard"
+      "perfil_en": "4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard",
+      "vitrine": {
+        "ordem": 3,
+        "destaque": 1,
+        "nome_curto": "Consumidor.gov.br",
+        "rotulo": "resolvidas entre quem avaliou, contra 80,9% no índice oficial",
+        "pergunta": "Quantas reclamações as empresas resolvem de verdade?",
+        "decisao": "O índice oficial conta como resolvida a reclamação que o consumidor não avaliou. Para saber se o problema acabou, olho só quem avaliou.",
+        "imagem": "img/vitrine-reclamacoes.webp",
+        "imagem_alt": "Topo do painel de reclamações, com a divisão de cada 100 reclamações entre resolvida, não resolvida e sem avaliação"
+      }
     },
     {
       "slug": "contas-a-receber-pme",
@@ -350,7 +380,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/contas-a-receber-pme",
       "painel": "https://carvalhoo3.github.io/contas-a-receber-pme/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "em_breve": false,
       "destaque": false,
       "perfil": "contas a receber de uma distribuidora fictícia, aging, DSO e previsão de caixa",
@@ -383,7 +413,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/retencao-clientes-varejo",
       "painel": "https://carvalhoo3.github.io/retencao-clientes-varejo/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "destaque": false,
       "perfil": "Coortes de retenção, RFM e curva ABC de uma loja online em SQL, com painel",
       "perfil_en": "Retention cohorts, RFM and ABC curve for an online store in SQL, with a dashboard",
@@ -417,7 +447,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/campanha-telemarketing-banco",
       "painel": "https://carvalhoo3.github.io/campanha-telemarketing-banco/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "destaque": false,
       "perfil": "Pontuação de clientes com regressão logística em numpy, 12 consultas SQL e Power BI",
       "perfil_en": "Customer scoring with logistic regression in numpy, 12 SQL queries and Power BI",
@@ -450,7 +480,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/conversao-loja-online",
       "painel": "https://carvalhoo3.github.io/conversao-loja-online/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "destaque": false,
       "perfil": "Memorando de conversão de 12.330 sessões: funções de janela em SQL e teste de proporções",
       "perfil_en": "Conversion memo on 12,330 sessions: SQL window functions and a proportion test",
@@ -483,7 +513,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/previsao-demanda-bicicletas",
       "painel": "https://carvalhoo3.github.io/previsao-demanda-bicicletas/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "destaque": false,
       "perfil": "Demanda por hora em SQL e previsão do dia seguinte contra uma linha de base simples",
       "perfil_en": "Hourly demand in SQL and a next-day forecast tested against a naive baseline",
@@ -516,7 +546,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/cancelamento-reservas-hotel",
       "painel": "https://carvalhoo3.github.io/cancelamento-reservas-hotel/painel.html",
-      "categoria": "Para empresas",
+      "categoria": "Decisão para empresa",
       "destaque": false,
       "perfil": "119.390 reservas de hotel: perda estimada e risco por segmento, com SQL e Power BI",
       "perfil_en": "119,390 hotel bookings: estimated loss and risk by segment, with SQL and Power BI",
@@ -524,7 +554,7 @@
     },
     {
       "slug": "dengue-campinas",
-      "titulo": "Dengue em Campinas: em que mês dá para prever a epidemia (SQL e Python)",
+      "titulo": "Dengue em Campinas: em que mês dá para prever a epidemia",
       "frase": "340.187 casos prováveis de dengue em Campinas em 13 temporadas (2013/14 a 2025/26), das notificações do SINAN, para saber com quanto tempo dá para prever o tamanho da epidemia.",
       "destaques": [
         {
@@ -604,7 +634,7 @@
     },
     {
       "slug": "ideb-escolas-campinas",
-      "titulo": "IDEB em Campinas: 17 de 117 escolas de anos finais na meta (SQL)",
+      "titulo": "IDEB em Campinas: 17 de 117 escolas de anos finais na meta",
       "frase": "Levantamento do IDEB de 2005 a 2025 das 212 escolas públicas de Campinas, com as planilhas oficiais do INEP, comparadas com o estado de São Paulo e o Brasil.",
       "destaques": [
         {
@@ -670,7 +700,7 @@
     },
     {
       "slug": "inflacao-por-item-ipca",
-      "titulo": "Inflação item por item: o que subiu e o que pesou no IPCA (SQL)",
+      "titulo": "Inflação item por item: o que subiu e o que pesou no IPCA",
       "frase": "Separei o IPCA nos seus 377 subitens, com a tabela 7060 do IBGE (Brasil e RM de São Paulo, jan/2020 a out/2026), para ver quem mais pesou no orçamento.",
       "destaques": [
         {
@@ -695,7 +725,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/inflacao-por-item-ipca",
       "painel": "https://carvalhoo3.github.io/inflacao-por-item-ipca/painel.html",
-      "categoria": "Economia",
+      "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "377 subitens do IPCA em SQL: alta de preço contra peso no orçamento",
       "perfil_en": "377 IPCA items in SQL: price increase versus weight in the budget",
@@ -728,7 +758,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/cambio-dolar-ptax",
       "painel": "https://carvalhoo3.github.io/cambio-dolar-ptax/painel.html",
-      "categoria": "Economia",
+      "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "PTAX do dólar e do euro de 2012 a 2026 em SQL, com simulador de custo de viagem",
       "perfil_en": "Dollar and euro PTAX rates from 2012 to 2026 in SQL, with a travel cost simulator",
@@ -736,7 +766,7 @@
     },
     {
       "slug": "juros-cartao-cheque-especial",
-      "titulo": "Juros do cartão e do cheque especial: SQL e painel com dados do BCB",
+      "titulo": "Juros do cartão: o rotativo chegou a 446,0% ao ano em out/2026",
       "frase": "Taxas médias de juros para pessoa física do Banco Central, de mar/2011 a out/2026, por modalidade de crédito, e a taxa de cada instituição em nov/2026.",
       "destaques": [
         {
@@ -761,7 +791,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/juros-cartao-cheque-especial",
       "painel": "https://carvalhoo3.github.io/juros-cartao-cheque-especial/painel.html",
-      "categoria": "Economia",
+      "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "Juros de pessoa física do Banco Central: ranking, teste de permutação e simulador de dívida",
       "perfil_en": "Brazilian consumer loan rates: ranking, permutation test and a debt simulator",
@@ -769,7 +799,7 @@
     },
     {
       "slug": "tesouro-direto-taxas",
-      "titulo": "Tesouro Direto: risco de vender antes do vencimento (SQL e Python)",
+      "titulo": "Tesouro Direto: o risco de vender antes do vencimento",
       "frase": "Diário de investigação com os preços diários do Tesouro Direto (Tesouro Transparente, licença ODbL), de 2004 a 2026.",
       "destaques": [
         {
@@ -777,7 +807,7 @@
           "texto": "das janelas de 12 meses do IPCA+ com mais de 10 anos terminaram com preço menor que no início"
         },
         {
-          "numero": "-40,9%",
+          "numero": "−40,9%",
           "texto": "pior variação de preço em 12 meses (Tesouro IPCA+ 2035, jan/2013)"
         },
         {
@@ -794,7 +824,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/tesouro-direto-taxas",
       "painel": "https://carvalhoo3.github.io/tesouro-direto-taxas/painel.html",
-      "categoria": "Economia",
+      "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "Risco de vender o Tesouro Direto antes do vencimento, em janelas de 12 meses de 2004 a 2026",
       "perfil_en": "Risk of selling Tesouro Direto bonds early, in 12-month windows from 2004 to 2026",
@@ -808,7 +838,7 @@
       "tecnologias": [],
       "github": "https://github.com/CarvalhoO3/tarifa-energia-aneel",
       "painel": "",
-      "categoria": "Economia",
+      "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "",
       "perfil_en": "",
@@ -840,7 +870,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/monitor-economia-automatico",
       "painel": "",
-      "categoria": "Engenharia de dados",
+      "categoria": "Economia e dinheiro",
       "destaque": false,
       "perfil": "Pipeline semanal no GitHub Actions com 4 séries do Banco Central, conferência e painel",
       "perfil_en": "Weekly GitHub Actions pipeline with 4 central bank series, checks and a dashboard",
@@ -873,7 +903,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/qualidade-dados-publicos",
       "painel": "",
-      "categoria": "Engenharia de dados",
+      "categoria": "Ferramentas e produto",
       "destaque": false,
       "perfil": "Verificador de qualidade de dados em Python com regras em YAML, testado na cota parlamentar",
       "perfil_en": "Python data quality checker with YAML rules, tested on congressional expense data",
@@ -881,7 +911,7 @@
     },
     {
       "slug": "pib-municipios-sp-sql",
-      "titulo": "PIB dos municípios de SP: a riqueza da região de Campinas em SQL",
+      "titulo": "PIB dos municípios de SP: Campinas e Paulínia fazem 48,1% da região",
       "frase": "Análise do PIB dos 645 municípios de SP de 2010 a 2023 (dados abertos do IBGE), focada na Região Metropolitana de Campinas.",
       "destaques": [
         {
@@ -907,7 +937,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/pib-municipios-sp-sql",
       "painel": "https://carvalhoo3.github.io/pib-municipios-sp-sql/painel.html",
-      "categoria": "Engenharia de dados",
+      "categoria": "Dados públicos do Brasil",
       "destaque": false,
       "perfil": "Pipeline da API do IBGE a um banco SQLite, com 11 conferências e 9 consultas sobre o PIB de SP",
       "perfil_en": "Pipeline from the IBGE API to SQLite, with 11 checks and 9 queries on São Paulo GDP",
@@ -915,7 +945,7 @@
     },
     {
       "slug": "nomes-brasil-ibge",
-      "titulo": "Nomes do Brasil: ciclos de moda nos dados do Censo 2010 (SQL e Python)",
+      "titulo": "Nomes do Brasil: ciclos de moda nos dados do Censo 2010",
       "frase": "Análise de como um nome vira moda e some, com os dados da API de Nomes do IBGE (Censo 2010, dado aberto federal).",
       "destaques": [
         {
@@ -939,7 +969,7 @@
       ],
       "github": "https://github.com/CarvalhoO3/nomes-brasil-ibge",
       "painel": "https://carvalhoo3.github.io/nomes-brasil-ibge/painel.html",
-      "categoria": "Engenharia de dados",
+      "categoria": "Dados públicos do Brasil",
       "destaque": false,
       "perfil": "API de Nomes do IBGE em SQL: ciclos de moda dos nomes e por que SP tem nomes mais antigos (moda ou migração)",
       "perfil_en": "IBGE names API in SQL: naming fashion cycles and why São Paulo's names skew older (fashion or migration)",
@@ -953,7 +983,7 @@
       "tecnologias": [],
       "github": "https://github.com/CarvalhoO3/empresas-abertas-campinas",
       "painel": "",
-      "categoria": "Engenharia de dados",
+      "categoria": "Dados públicos do Brasil",
       "destaque": false,
       "perfil": "",
       "perfil_en": "",
