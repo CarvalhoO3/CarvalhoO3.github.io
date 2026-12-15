@@ -283,6 +283,38 @@
       "perfil_en": "savings vs. CDI after inflation, Brazilian Central Bank series"
     },
     {
+      "slug": "salario-minimo-poder-de-compra",
+      "titulo": "Poder de compra do salário mínimo desde 1994",
+      "frase": "Poder de compra do salário mínimo desde 1994, com SQL e teste estatístico: o salário de hoje compra 2,97 vezes o que o de 1994 comprava, mas perde em média 5% de janeiro a dezembro.",
+      "destaques": [
+        {
+          "numero": "2,97x",
+          "texto": "o que o salário mínimo de hoje compra perto do de jul/1994, descontada a inflação (IPCA)"
+        },
+        {
+          "numero": "5,0%",
+          "texto": "de perda média de janeiro a dezembro nos ciclos de 2010 a 2025 (intervalo de 95%: 4,1% a 6,0%)"
+        },
+        {
+          "numero": "24",
+          "texto": "dos 33 anos com ganho real; 6 tiveram perda e 3 só repuseram a inflação"
+        }
+      ],
+      "tecnologias": [
+        "SQL",
+        "Python",
+        "pandas",
+        "matplotlib"
+      ],
+      "github": "https://github.com/CarvalhoO3/salario-minimo-poder-de-compra",
+      "painel": "https://carvalhoo3.github.io/salario-minimo-poder-de-compra/painel.html",
+      "categoria": "Economia e dinheiro",
+      "em_breve": false,
+      "destaque": false,
+      "perfil": "poder de compra do salário mínimo desde 1994, com SQL e teste estatístico",
+      "perfil_en": "minimum wage purchasing power since 1994, SQL and statistical test"
+    },
+    {
       "slug": "gastos-por-categoria",
       "titulo": "Gastos por categoria: o extrato do banco separado e as cobranças fixas achadas",
       "frase": "Ferramenta que lê o extrato do banco em CSV, separa os gastos por categoria e acha as cobranças fixas. O exemplo usa dados fictícios: um extrato de 12 meses gerado para teste.",
@@ -850,20 +882,6 @@
       "perfil": "Risco de vender o Tesouro Direto antes do vencimento, em janelas de 12 meses de 2004 a 2026",
       "perfil_en": "Risk of selling Tesouro Direto bonds early, in 12-month windows from 2004 to 2026",
       "em_breve": false
-    },
-    {
-      "slug": "tarifa-energia-aneel",
-      "titulo": "",
-      "frase": "",
-      "destaques": [],
-      "tecnologias": [],
-      "github": "https://github.com/CarvalhoO3/tarifa-energia-aneel",
-      "painel": "",
-      "categoria": "Economia e dinheiro",
-      "destaque": false,
-      "perfil": "",
-      "perfil_en": "",
-      "em_breve": true
     },
     {
       "slug": "monitor-economia-automatico",
